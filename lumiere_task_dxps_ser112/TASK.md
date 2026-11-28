@@ -3,13 +3,13 @@
 
 ### Blind pre-test before submission (image only, no source lookup)
 
-**Prompt v2** (section 10, as submitted). Single-pass runs: one look at the image, no cropping,
+**Prompt v3** (section 10, as submitted). Single-pass runs: one look at the image, no cropping,
 zooming, pixel analysis or scripting — the way a vision-language model block answers.
 
 | Run | Harness | Answer | Outcome |
 |---|---|---|---|
 | Opus | single pass | 25.0 | **Fail**: panel A's 2.8 bond read as ending on Ser112 OG, so two bonds counted as lost |
-| Sonnet | single pass | 28.6 | **Fail**: counted 7 bonds, inventing a repeat across views, and bound the Tyr98 contact to Ser112 OG |
+| Sonnet | single pass | 14.3 | **Fail**: lost bond identified correctly, but the panel A Ser112 bond counted as drawn in both views |
 | Opus | crops + yellow-pixel scan | 12.5 | Pass (see below) |
 | **GTFA** | | **12.5** | |
 
@@ -23,10 +23,10 @@ dashed chains; it then resolved both discriminations and returned the GTFA. That
 that a peer in the lab can answer the question from the image, and it independently confirms the
 bond count of eight with no duplicates between views.
 
-**Prompt v1** (superseded, wording flagged by the Prompt Checker — see section 10). Both runs were
-tool-assisted, so they were harsher than a model block: Opus 33.3 (fail, counted 6 distinct bonds
-and lost 2), Sonnet 14.3 (fail, counted 7). Recorded for completeness; the v2 table above is the
-pre-test of record.
+**Earlier prompt versions** (superseded; see section 10 for the two Prompt Checker findings).
+v1, tool-assisted and so harsher than a model block: Opus 33.3 (fail), Sonnet 14.3 (fail).
+v2, single pass: Opus 25.0 (fail), Sonnet 28.6 (fail). Every run to date has failed except the
+tool-assisted solvability control. The v3 table above is the pre-test of record.
 
 ---
 
@@ -85,18 +85,22 @@ Copyright: © 2023 by the authors. Licensee MDPI, Basel, Switzerland. This artic
 
 ### 10. Prompt
 ```
-Image 1 shows two views, A and B, of the same active site of a bacterial thiamine diphosphate-dependent enzyme determined by X-ray crystallography at 1.60 A resolution. The covalent cofactor adduct butyl PLThDP occupies the site, and selected residues are labelled with residue name and number. Interatomic distances are given in Angstroms.
+Image 1 shows two views, A and B, of the same active site of a bacterial thiamine diphosphate-dependent enzyme determined by X-ray crystallography at $1.60\ \text{\AA}$ resolution. The covalent cofactor adduct butyl PLThDP occupies the site, and selected residues are labelled with residue name and number. Interatomic distances are given in $\text{\AA}$.
 
 A site-directed mutant of this enzyme is prepared in which Ser112 is replaced by alanine. Assume that no other atom, water molecule or contact in the site changes position. Of the hydrogen bonds shown in Image 1, what percentage can no longer form in the mutant? Count distinct hydrogen bonds: a bond that is drawn in both views counts once, not twice. Give your answer as a percentage to one decimal place, for example 37.5.
 ```
-(767 characters, within the 2000-character limit.)
+(789 characters, within the 2000-character limit.)
 
-**Prompt v1 (superseded).** The counting sentence originally read "Count each hydrogen
-bond drawn in the image once, including any that appears in both views." The Prompt
-Checker raised a MAJOR ERROR, WORDING_AMBIGUITY: it was unclear whether a bond shown in
-both panels counts once overall or once per panel. The replacement states the rule
-directly and asserts nothing about whether any bond is in fact repeated, so the solver
-must still establish that for themselves.
+**Prompt revisions, both from Prompt Checker findings.**
+- v1 → v2, MAJOR ERROR / WORDING_AMBIGUITY. The counting sentence read "Count each
+  hydrogen bond drawn in the image once, including any that appears in both views",
+  which could be taken as once per panel rather than once overall. Replaced with
+  "Count distinct hydrogen bonds: a bond that is drawn in both views counts once, not
+  twice." The new wording states the rule in one direction only and still asserts
+  nothing about whether any bond is in fact repeated, so the solver must establish that.
+- v2 → v3, MAJOR ERROR / MATH_NOTATION. The resolution was written "1.60 A", and "A"
+  denotes amperes. Both unit mentions now use KaTeX: $1.60\ \text{\AA}$ and
+  $\text{\AA}$.
 
 ### 11. Ground Truth Final Answer (GTFA)
 ```
@@ -138,7 +142,7 @@ Both panels are sharp and evenly lit on a white background. Colours are saturate
 
 ### 19. Step-by-step solution
 ```
-Step 1: Read the layout. Panels A and B show one active site from two viewpoints. The grey-carbon molecule is the covalent adduct butyl PLThDP; the pale green molecules are protein residues, labelled with name and number; the solid red spheres in panel B are ordered water molecules. Yellow dashed lines with numbers mark hydrogen bonds and their lengths in Angstroms.
+Step 1: Read the layout. Panels A and B show one active site from two viewpoints. The grey-carbon molecule is the covalent adduct butyl PLThDP; the pale green molecules are protein residues, labelled with name and number; the solid red spheres in panel B are ordered water molecules. Yellow dashed lines with numbers mark hydrogen bonds and their lengths in $\text{\AA}$.
 Step 2: Enumerate the hydrogen bonds drawn in panel A. There are three: the aminopyrimidine nitrogen of the adduct to an oxygen of the phosphonolactyl group (2.7); that same nitrogen to an oxygen of Ser112 (2.8); and an oxygen of the adduct to a ring nitrogen of His40 (2.9).
 Step 3: Enumerate the hydrogen bonds drawn in panel B. There are five: the adduct to the upper water (2.7); that water to a ring nitrogen of His426 (2.8); an adduct oxygen to the second water (2.8); that second water to an oxygen of Ser112 (2.7); and that second water to the hydroxyl oxygen of Tyr98 (2.9).
 Step 4: Check for bonds drawn in both views. Compare the atom pairs joined in Step 2 and Step 3. No pair is repeated: every panel A bond joins the adduct directly to a residue or to itself, while four of the five panel B bonds involve a water molecule, and the fifth joins an adduct oxygen to a water. In particular the panel B line labelled 2.8 in the middle of the panel begins on an adduct oxygen and terminates on the red sphere; it crosses in front of the Ser112 backbone carbonyl without ending on it, so it is not a second drawing of the panel A contact. The total number of distinct hydrogen bonds drawn is therefore 3 + 5 = 8.
@@ -152,11 +156,11 @@ Final Answer: 12.5
 ### 20. References
 ```
 1. Image source: Gawriljuk, V.O.; Oerlemans, R.; Gierse, R.M.; Jotwani, R.; Hirsch, A.K.H.; Groves, M.R. Structure of Mycobacterium tuberculosis 1-Deoxy-D-Xylulose 5-Phosphate Synthase in Complex with Butylacetylphosphonate. Crystals 2023, 13(5), 737. https://doi.org/10.3390/cryst13050737
-   - Figure 2 and its legend: the two views of the active site, the identity of butyl PLThDP, the green-highlighted residues, the red spheres as water molecules, and dashed lines as hydrogen bonds with distances in Angstroms. Supports Steps 1–3.
-   - Section 3.1: the BAP–ΔMtDXPS structure was refined to 1.60 Å. Supports Step 1.
+   - Figure 2 and its legend: the two views of the active site, the identity of butyl PLThDP, the green-highlighted residues, the red spheres as water molecules, and dashed lines as hydrogen bonds with distances in $\text{\AA}$. Supports Steps 1–3.
+   - Section 3.1: the BAP–ΔMtDXPS structure was refined to $1.60\ \text{\AA}$. Supports Step 1.
    - Section 3.3: the C2α-hydroxyl interacts with His426 through a water molecule. Supports Step 3.
 2. Deposited coordinates: PDB 8OGH (M. tuberculosis DXPS in complex with butylacetylphosphonate), https://www.ebi.ac.uk/pdbe/entry/pdb/8ogh
-   - Chain A contacts confirm the atoms joined by each drawn line, including ligand N4′ to Ser112 backbone O at 2.77 Å and the bridging water to Ser112 OG at 2.89 Å, Tyr98 OH at 2.76 Å and the ligand at 2.73 Å. Supports Steps 2–5.
+   - Chain A contacts confirm the atoms joined by each drawn line, including ligand N4′ to Ser112 backbone O at $2.77\ \text{\AA}$ and the bridging water to Ser112 OG at $2.89\ \text{\AA}$, Tyr98 OH at $2.76\ \text{\AA}$ and the ligand at $2.73\ \text{\AA}$. Supports Steps 2–5.
 ```
 
 ### 21. Distractors
@@ -203,6 +207,9 @@ Distractors (incorrect answers only). Note that in testing we provided the model
 - **WORDING_AMBIGUITY (raised and resolved).** The v1 counting sentence could be read as "once
   per panel"; see the note under section 10. The current wording states the rule in one direction
   only and leaves the question of whether any bond repeats to the solver.
+- **MATH_NOTATION (raised and resolved).** v2 wrote the resolution as "1.60 A", which denotes
+  amperes. The prompt, the golden solution and the references now use KaTeX $\text{\AA}$ for
+  every angstrom, with no Unicode unit glyphs anywhere in the submitted fields.
 - **Is the answer in the publication?** No. The paper never counts the bonds in Figure 2, never
   discusses a Ser112Ala mutant and reports no such percentage. A reverse image search returns the
   paper, which does not contain the answer.
