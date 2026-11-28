@@ -1,32 +1,33 @@
 # Project Lumière (Life Sciences): Protein-ligand
-## DXPS active site — Ser112Ala and the hydrogen-bond network of the butyl PLThDP adduct
+## DXPS active site — Ser112Ala/Tyr98Phe and the hydrogen-bond network of the butyl PLThDP adduct
 
 ### Blind pre-test before submission (image only, no source lookup)
 
-**Prompt v3** (section 10, as submitted). Single-pass runs: one look at the image, no cropping,
+**Prompt v4** (section 10, as submitted). Single-pass runs: one look at the image, no cropping,
 zooming, pixel analysis or scripting — the way a vision-language model block answers.
 
 | Run | Harness | Answer | Outcome |
 |---|---|---|---|
-| Opus | single pass | 25.0 | **Fail**: panel A's 2.8 bond read as ending on Ser112 OG, so two bonds counted as lost |
-| Sonnet | single pass | 14.3 | **Fail**: lost bond identified correctly, but the panel A Ser112 bond counted as drawn in both views |
-| Opus | crops + yellow-pixel scan | 12.5 | Pass (see below) |
-| **GTFA** | | **12.5** | |
+| Opus | single pass | 37.5 | **Fail**: denominator correct at 8, but panel A's 2.8 bond assigned to Ser112 OG, so three bonds counted as lost |
+| Sonnet | single pass | 33.3 | **Fail**: two bonds counted as drawn in both views, giving 6 distinct, and Tyr98 bound to Ser112 OG |
+| **GTFA** | | **25.0** | |
 
-Both single-pass runs failed, neither on arithmetic and neither on reading text. The Opus failure
-is the intended one: it assumed Ser112 reaches the ligand through its hydroxyl, when Image 1 shows
-that line ending on the backbone carbonyl oxygen, drawn as a double bond.
+Both failed on image interpretation, neither on arithmetic or on reading text. The Opus failure is
+the intended one: it read the panel A contact as reaching Ser112's side-chain hydroxyl, when
+Image 1 shows that line ending on the backbone carbonyl oxygen, drawn as a double bond.
 
-The third run is a **human-solvability control, not a pass of the failure bar**. Given tools, the
-agent magnified the Ser112 region in both panels and ran a pixel-cluster scan to enumerate the
-dashed chains; it then resolved both discriminations and returned the GTFA. That is the §8.1 test
-that a peer in the lab can answer the question from the image, and it independently confirms the
-bond count of eight with no duplicates between views.
+**Why this version exists.** The earlier single-mutant question (Ser112Ala alone, GTFA 12.5) was
+**solved by the platform's model block**, so it failed the §9 bar that 2 of 2 responses must fail,
+and §8.2 pitfall 8 forbids delivering a task the model got right. Naming one residue focused
+attention on the single place the trap lived. Adding the Tyr98Phe substitution forces a second
+side-chain hydroxyl to be traced while keeping the backbone-versus-side-chain discrimination
+decisive: get that one call wrong and the answer moves to 37.5.
 
-**Earlier prompt versions** (superseded; see section 10 for the two Prompt Checker findings).
-v1, tool-assisted and so harsher than a model block: Opus 33.3 (fail), Sonnet 14.3 (fail).
-v2, single pass: Opus 25.0 (fail), Sonnet 28.6 (fail). Every run to date has failed except the
-tool-assisted solvability control. The v3 table above is the pre-test of record.
+**Superseded versions**, all on the same image (see section 10 for the Prompt Checker findings):
+v1 tool-assisted — Opus 33.3 fail, Sonnet 14.3 fail. v2 single pass — Opus 25.0 fail, Sonnet 28.6
+fail. v3 single pass — Opus 25.0 fail, Sonnet 14.3 fail, but **passed by the platform block**, which
+is what retired it. A v3 tool-assisted control returned the then-GTFA of 12.5 and confirmed the
+bond count of eight with no duplicates between views; that count carries over unchanged to v4.
 
 ---
 
@@ -87,24 +88,24 @@ Copyright: © 2023 by the authors. Licensee MDPI, Basel, Switzerland. This artic
 ```
 Image 1 shows two views, A and B, of the same active site of a bacterial thiamine diphosphate-dependent enzyme determined by X-ray crystallography at $1.60\ \text{\AA}$ resolution. The covalent cofactor adduct butyl PLThDP occupies the site, and selected residues are labelled with residue name and number. Interatomic distances are given in $\text{\AA}$.
 
-A site-directed mutant of this enzyme is prepared in which Ser112 is replaced by alanine. Assume that no other atom, water molecule or contact in the site changes position. Of the hydrogen bonds shown in Image 1, what percentage can no longer form in the mutant? Count distinct hydrogen bonds: a bond that is drawn in both views counts once, not twice. Give your answer as a percentage to one decimal place, for example 37.5.
+A site-directed double mutant of this enzyme is prepared in which Ser112 is replaced by alanine and Tyr98 by phenylalanine. Assume that no other atom, water molecule or contact in the site changes position. Of the hydrogen bonds shown in Image 1, what percentage can no longer form in the mutant? Count distinct hydrogen bonds: a bond that is drawn in both views counts once, not twice. Give your answer as a percentage to one decimal place, for example 62.5.
 ```
-(789 characters, within the 2000-character limit.)
+(816 characters, within the 2000-character limit.)
 
-**Prompt revisions, both from Prompt Checker findings.**
-- v1 → v2, MAJOR ERROR / WORDING_AMBIGUITY. The counting sentence read "Count each
-  hydrogen bond drawn in the image once, including any that appears in both views",
-  which could be taken as once per panel rather than once overall. Replaced with
-  "Count distinct hydrogen bonds: a bond that is drawn in both views counts once, not
-  twice." The new wording states the rule in one direction only and still asserts
-  nothing about whether any bond is in fact repeated, so the solver must establish that.
-- v2 → v3, MAJOR ERROR / MATH_NOTATION. The resolution was written "1.60 A", and "A"
-  denotes amperes. Both unit mentions now use KaTeX: $1.60\ \text{\AA}$ and
-  $\text{\AA}$.
+**Prompt revisions.**
+- v1 → v2, Prompt Checker MAJOR ERROR / WORDING_AMBIGUITY. The counting sentence read "Count
+  each hydrogen bond drawn in the image once, including any that appears in both views", which
+  could be taken as once per panel. Replaced with "Count distinct hydrogen bonds: a bond that is
+  drawn in both views counts once, not twice."
+- v2 → v3, Prompt Checker MAJOR ERROR / MATH_NOTATION. The resolution was written "1.60 A", and
+  "A" denotes amperes. Both unit mentions now use KaTeX: $1.60\ \text{\AA}$ and $\text{\AA}$.
+- v3 → v4, failure bar. The platform's model block solved the single-mutant question, so a second
+  substitution (Tyr98Phe) was added. The worked format example also changed from 37.5 to 62.5,
+  because 37.5 is now the most likely wrong answer and must not be shown in the prompt.
 
 ### 11. Ground Truth Final Answer (GTFA)
 ```
-12.5
+25.0
 ```
 
 ### 12. Answer format
@@ -114,19 +115,19 @@ Decimal (one decimal place)
 To fill in from the platform: Block 1 – Response 1: ___; Block 2 – Response 1: ___.
 
 ### 14–16. Failed responses / response to justify / error type
-Mark every response that is not 12.5 as failed, justify Block 1, and choose error type
+Mark every response that is not 25.0 as failed, justify Block 1, and choose error type
 **Label–element or axis mis-binding (reads every label correctly but attaches it to the wrong
 object)**. If the response instead merges bonds across the two views, **Data extraction error**
 is the closer fit.
 
 ### 17. Failure justification (draft; swap each [quote …] for the model's own sentence)
 ```
-The response sets the problem up correctly. It recognises that panels A and B are two views of one active site, that alanine has no side-chain hydroxyl, and that only contacts requiring the Ser112 hydroxyl are lost in the mutant. It also reads every printed distance and residue label correctly. The error is in what it binds those labels to. It writes [quote …], attaching the Ser112 contact in panel A to the residue's side-chain hydroxyl. Image 1 shows otherwise. In panel A the dashed line from the ligand's aminopyrimidine nitrogen ends on an oxygen drawn as a double bond, that is, the backbone carbonyl of Ser112; the side-chain hydroxyl is the separate single red stick on the opposite side of the Cα, and no dashed line reaches it in that view. The only drawn contact that requires the Ser112 hydroxyl is the short line to the water molecule in panel B. Alanine retains the backbone carbonyl, so exactly one of the eight drawn hydrogen bonds is abolished: 1/8 = 12.5%. The mistake is a misreading of which atom a drawn line terminates on, not text recognition, not arithmetic and not downstream reasoning.
+The response sets the problem up correctly. It recognises that panels A and B are two views of one active site, that alanine carries no side-chain hydroxyl and phenylalanine none at the position of the tyrosine hydroxyl, and that only contacts requiring those two hydroxyls are lost. It reads every printed distance and residue label correctly, and it arrives at the right total of eight distinct hydrogen bonds. The error is in what it binds one of those labels to. It writes [quote …], attaching the Ser112 contact in panel A to the residue's side-chain hydroxyl. Image 1 shows otherwise. In panel A the dashed line from the ligand's aminopyrimidine nitrogen ends on an oxygen drawn as a double bond, two parallel red sticks, which is the backbone carbonyl of Ser112; the side-chain hydroxyl is the separate single red stick projecting from the opposite side of the Cα, and no dashed line reaches it in that view. Alanine retains the backbone carbonyl, so that bond survives the substitution. The only drawn contacts abolished are the two in panel B that reach the Ser112 side-chain hydroxyl and the Tyr98 hydroxyl, giving 2/8 = 25.0%. Counting a third bond as lost is a misreading of which atom a drawn line terminates on, not text recognition, not arithmetic and not downstream reasoning.
 ```
 
 ### (Backup) Failure justification — merge error (Block 2)
 ```
-This response also fails, by a different route. It identifies the lost contact correctly but reports [quote …], treating one hydrogen bond as appearing in both panels and so counting fewer than eight distinct bonds. Image 1 does not repeat any bond between the views. The line labelled 2.8 in panel B begins on a ligand oxygen and ends on the red sphere; it passes in front of the Ser112 backbone carbonyl without terminating there, which is why it can be mistaken for the panel A contact between the ligand nitrogen and that same carbonyl. The two lines have different endpoints and are different bonds. With three drawn bonds in panel A and five in panel B, none shared, the denominator is eight and the answer is 1/8 = 12.5%. The error is in extracting which atoms a drawn line connects, not in calculation.
+This response fails by a different route. It reports [quote …], treating bonds drawn in panel A as redrawn in panel B and so counting fewer than eight distinct hydrogen bonds. Image 1 repeats no bond between the views. Every bond in panel A joins the adduct directly to a residue or to itself, whereas every bond in panel B involves one of the two ordered water molecules. The panel B line that appears to duplicate the panel A contact begins on a ligand oxygen and ends on a water sphere; it passes in front of the Ser112 backbone carbonyl without terminating there, which is what makes it look like the same bond. With three bonds in panel A and five in panel B, none shared, the denominator is eight. Two of them require a hydroxyl that the double mutant removes, so the answer is 2/8 = 25.0%. The error is in extracting which atoms a drawn line connects, not in calculation.
 ```
 
 ### 18. Image description
@@ -146,11 +147,12 @@ Step 1: Read the layout. Panels A and B show one active site from two viewpoints
 Step 2: Enumerate the hydrogen bonds drawn in panel A. There are three: the aminopyrimidine nitrogen of the adduct to an oxygen of the phosphonolactyl group (2.7); that same nitrogen to an oxygen of Ser112 (2.8); and an oxygen of the adduct to a ring nitrogen of His40 (2.9).
 Step 3: Enumerate the hydrogen bonds drawn in panel B. There are five: the adduct to the upper water (2.7); that water to a ring nitrogen of His426 (2.8); an adduct oxygen to the second water (2.8); that second water to an oxygen of Ser112 (2.7); and that second water to the hydroxyl oxygen of Tyr98 (2.9).
 Step 4: Check for bonds drawn in both views. Compare the atom pairs joined in Step 2 and Step 3. No pair is repeated: every panel A bond joins the adduct directly to a residue or to itself, while four of the five panel B bonds involve a water molecule, and the fifth joins an adduct oxygen to a water. In particular the panel B line labelled 2.8 in the middle of the panel begins on an adduct oxygen and terminates on the red sphere; it crosses in front of the Ser112 backbone carbonyl without ending on it, so it is not a second drawing of the panel A contact. The total number of distinct hydrogen bonds drawn is therefore 3 + 5 = 8.
-Step 5: Identify which Ser112 atoms are involved. Serine has a backbone amide nitrogen, a backbone carbonyl oxygen and a side chain that ends in a hydroxyl oxygen. In panel A the 2.8 line ends on an oxygen rendered as two parallel sticks, the double bond of the backbone carbonyl. In panel B the 2.7 line from the second water ends on a single-stick oxygen projecting from the opposite side of the Cα, the side-chain hydroxyl.
-Step 6: Apply the mutation. Alanine differs from serine in having a methyl side chain with no hydroxyl group, while the backbone amide and carbonyl are unchanged. In the Ser112Ala mutant the side-chain hydroxyl is absent, so the hydrogen bond it makes to the water in panel B cannot form. The backbone carbonyl remains, so the panel A bond at 2.8 is retained.
-Step 7: Count the losses. Of the eight drawn hydrogen bonds, exactly one requires the Ser112 side-chain hydroxyl. The other seven involve the adduct, His40, His426, Tyr98, the two waters or the Ser112 backbone, none of which is altered by the substitution.
-Step 8: Convert to a percentage. $\frac{1}{8} \times 100 = 12.5$.
-Final Answer: 12.5
+Step 5: Identify which Ser112 atoms are involved. Serine has a backbone amide nitrogen, a backbone carbonyl oxygen and a side chain ending in a hydroxyl oxygen. In panel A the 2.8 line ends on an oxygen rendered as two parallel sticks, the double bond of the backbone carbonyl. In panel B the line running from the second water up to the right ends on a single-stick oxygen projecting from the opposite side of the Calpha, the side-chain hydroxyl. So one drawn bond reaches the Ser112 backbone and one reaches its side chain.
+Step 6: Identify the Tyr98 atom involved. Tyrosine is a benzene ring carrying a single hydroxyl group. The remaining line in that cluster runs down and to the right and ends on the red oxygen at the end of the Tyr98 ring, its phenolic hydroxyl. One drawn bond reaches it.
+Step 7: Apply the substitutions. Alanine has a methyl side chain and no hydroxyl, while its backbone amide and carbonyl are unchanged. Phenylalanine has the same ring as tyrosine but no hydroxyl on it. The double mutant therefore deletes the Ser112 side-chain hydroxyl and the Tyr98 phenolic hydroxyl, and nothing else.
+Step 8: Count the losses. The bond from the second water to the Ser112 side-chain hydroxyl cannot form, and neither can the bond to the Tyr98 hydroxyl: two bonds. The panel A bond at 2.8 is retained, because it uses the Ser112 backbone carbonyl, which alanine keeps. The remaining five bonds involve the adduct, His40, His426 or the waters, none of which is altered.
+Step 9: Convert to a percentage. $\frac{2}{8} \times 100 = 25$.
+Final Answer: 25.0
 ```
 
 ### 20. References
@@ -166,21 +168,21 @@ Final Answer: 12.5
 ### 21. Distractors
 ```
 Distractors (incorrect answers only). Note that in testing we provided the model all potential answers, including the GTFA.
-1) 33.3
-2) 14.3
-3) 25.0
-4) 28.6
-5) 16.7
+1) 37.5
+2) 33.3
+3) 12.5
+4) 42.9
+5) 28.6
 ```
 
 **How each distractor arises (for reference, not for the form):**
-- 25.0 = 2/8: the denominator right, but the Ser112 backbone contact wrongly assigned to the side
-  chain. **This is the single-pass Opus answer.**
-- 28.6 = 2/7: that same error plus one bond wrongly treated as drawn in both views. **This is the
-  single-pass Sonnet answer.**
-- 33.3 = 2/6: both Ser112 contacts counted as lost and two bonds treated as shared.
-- 14.3 = 1/7: the side-chain/backbone distinction read correctly, but one bond counted as shared.
-- 16.7 = 1/6: the lost bond identified correctly but two bonds merged across the views.
+- 37.5 = 3/8: the denominator right, but the panel A Ser112 contact wrongly assigned to the side
+  chain, so a third bond is counted as lost. **This is the single-pass Opus answer.**
+- 33.3 = 2/6: two bonds wrongly treated as drawn in both views. **This is the single-pass Sonnet
+  answer.**
+- 12.5 = 1/8: only one of the two deleted hydroxyls traced to a drawn bond.
+- 42.9 = 3/7: the side-chain misreading plus one bond counted as shared.
+- 28.6 = 2/7: the losses identified correctly but one bond counted as shared.
 
 ### 22. Answers to likely checker or reviewer flags
 - **SYNTHETIC_OR_SCHEMATIC.** Image 1 is a rendering of experimentally determined coordinates:
@@ -203,7 +205,17 @@ Distractors (incorrect answers only). Note that in testing we provided the model
 - **Ambiguity / single answer.** Each drawn line has two identifiable endpoints, so the set of
   bonds is fixed. The prompt fixes the counting convention (distinct bonds; one drawn in both
   views counts once, not twice), the output format and the precision. The "no other atom moves"
-  clause removes any argument about the water relaxing into the cavity left by the mutation.
+  clause removes any argument about the waters relaxing into the cavities left by the mutations.
+- **The Tyr98 line, if read differently.** Both pre-test models took the line into Tyr98 to run
+  from the Ser112 side-chain hydroxyl rather than from the water. The answer is unchanged either
+  way: on that reading one drawn bond still requires the Ser112 hydroxyl and one still requires the
+  Tyr98 hydroxyl, so two of eight are abolished and the result is still 25.0. The deposited
+  coordinates settle the geometry — the bridging water contacts the ligand at $2.73\ \text{\AA}$,
+  Tyr98 OH at $2.76\ \text{\AA}$ and Ser112 OG at $2.89\ \text{\AA}$ — but no part of the GTFA
+  depends on which of those two readings a solver takes.
+- **Failure bar (§9).** The single-mutant predecessor of this task was solved by the platform's
+  model block and was retired for that reason rather than submitted. This version adds a second
+  substitution; both single-pass pre-test runs fail, at 37.5 and 33.3.
 - **WORDING_AMBIGUITY (raised and resolved).** The v1 counting sentence could be read as "once
   per panel"; see the note under section 10. The current wording states the rule in one direction
   only and leaves the question of whether any bond repeats to the solver.
