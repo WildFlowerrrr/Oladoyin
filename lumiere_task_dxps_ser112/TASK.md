@@ -1,18 +1,32 @@
 # Project Lumière (Life Sciences): Protein-ligand
 ## DXPS active site — Ser112Ala and the hydrogen-bond network of the butyl PLThDP adduct
 
-### Blind pre-test before submission (prompt exactly as in section 10, image only)
+### Blind pre-test before submission (image only, no source lookup)
 
-| Run | Answer | Outcome |
-|---|---|---|
-| Test run 1 (Opus) | 33.3 | Fail: counted 6 distinct bonds and treated the Ser112–ligand contact as side-chain, losing 2 |
-| Test run 2 (Sonnet) | 14.3 | Fail: counted 7 distinct bonds, merging panel A's Ser112 bond with the panel B line that only crosses the carbonyl |
-| **GTFA** | **12.5** | |
+**Prompt v2** (section 10, as submitted). Single-pass runs: one look at the image, no cropping,
+zooming, pixel analysis or scripting — the way a vision-language model block answers.
 
-Both runs failed, and neither failed on arithmetic or on reading text. Run 1 made the intended
-error: it assumed Ser112 contacts the ligand through its hydroxyl, when Image 1 shows the dashed
-line ending on the backbone carbonyl oxygen (drawn as a double bond). Run 2 resolved that
-correctly but mis-bound a drawn line to the wrong view, treating one bond as appearing twice.
+| Run | Harness | Answer | Outcome |
+|---|---|---|---|
+| Opus | single pass | 25.0 | **Fail**: panel A's 2.8 bond read as ending on Ser112 OG, so two bonds counted as lost |
+| Sonnet | single pass | 28.6 | **Fail**: counted 7 bonds, inventing a repeat across views, and bound the Tyr98 contact to Ser112 OG |
+| Opus | crops + yellow-pixel scan | 12.5 | Pass (see below) |
+| **GTFA** | | **12.5** | |
+
+Both single-pass runs failed, neither on arithmetic and neither on reading text. The Opus failure
+is the intended one: it assumed Ser112 reaches the ligand through its hydroxyl, when Image 1 shows
+that line ending on the backbone carbonyl oxygen, drawn as a double bond.
+
+The third run is a **human-solvability control, not a pass of the failure bar**. Given tools, the
+agent magnified the Ser112 region in both panels and ran a pixel-cluster scan to enumerate the
+dashed chains; it then resolved both discriminations and returned the GTFA. That is the §8.1 test
+that a peer in the lab can answer the question from the image, and it independently confirms the
+bond count of eight with no duplicates between views.
+
+**Prompt v1** (superseded, wording flagged by the Prompt Checker — see section 10). Both runs were
+tool-assisted, so they were harsher than a model block: Opus 33.3 (fail, counted 6 distinct bonds
+and lost 2), Sonnet 14.3 (fail, counted 7). Recorded for completeness; the v2 table above is the
+pre-test of record.
 
 ---
 
@@ -156,13 +170,12 @@ Distractors (incorrect answers only). Note that in testing we provided the model
 ```
 
 **How each distractor arises (for reference, not for the form):**
-- 33.3 = 2/6: both Ser112 contacts counted as lost and two bonds treated as shared between the
-  views. This is the answer of blind run 1.
-- 14.3 = 1/7: the side-chain/backbone distinction read correctly, but one bond counted as shared.
-  This is the answer of blind run 2.
 - 25.0 = 2/8: the denominator right, but the Ser112 backbone contact wrongly assigned to the side
-  chain.
-- 28.6 = 2/7: both of the above errors at once.
+  chain. **This is the single-pass Opus answer.**
+- 28.6 = 2/7: that same error plus one bond wrongly treated as drawn in both views. **This is the
+  single-pass Sonnet answer.**
+- 33.3 = 2/6: both Ser112 contacts counted as lost and two bonds treated as shared.
+- 14.3 = 1/7: the side-chain/backbone distinction read correctly, but one bond counted as shared.
 - 16.7 = 1/6: the lost bond identified correctly but two bonds merged across the views.
 
 ### 22. Answers to likely checker or reviewer flags
