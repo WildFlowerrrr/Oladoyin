@@ -73,9 +73,16 @@ Copyright: © 2023 by the authors. Licensee MDPI, Basel, Switzerland. This artic
 ```
 Image 1 shows two views, A and B, of the same active site of a bacterial thiamine diphosphate-dependent enzyme determined by X-ray crystallography at 1.60 A resolution. The covalent cofactor adduct butyl PLThDP occupies the site, and selected residues are labelled with residue name and number. Interatomic distances are given in Angstroms.
 
-A site-directed mutant of this enzyme is prepared in which Ser112 is replaced by alanine. Assume that no other atom, water molecule or contact in the site changes position. Of the hydrogen bonds shown in Image 1, what percentage can no longer form in the mutant? Count each hydrogen bond drawn in the image once, including any that appears in both views. Give your answer as a percentage to one decimal place, for example 37.5.
+A site-directed mutant of this enzyme is prepared in which Ser112 is replaced by alanine. Assume that no other atom, water molecule or contact in the site changes position. Of the hydrogen bonds shown in Image 1, what percentage can no longer form in the mutant? Count distinct hydrogen bonds: a bond that is drawn in both views counts once, not twice. Give your answer as a percentage to one decimal place, for example 37.5.
 ```
-(886 characters, within the 2000-character limit.)
+(767 characters, within the 2000-character limit.)
+
+**Prompt v1 (superseded).** The counting sentence originally read "Count each hydrogen
+bond drawn in the image once, including any that appears in both views." The Prompt
+Checker raised a MAJOR ERROR, WORDING_AMBIGUITY: it was unclear whether a bond shown in
+both panels counts once overall or once per panel. The replacement states the rule
+directly and asserts nothing about whether any bond is in fact repeated, so the solver
+must still establish that for themselves.
 
 ### 11. Ground Truth Final Answer (GTFA)
 ```
@@ -177,9 +184,12 @@ Distractors (incorrect answers only). Note that in testing we provided the model
 - **MULTIPLE_CHOICE_IMPLIED.** No answer options appear in the prompt, and the answer space is any
   percentage to one decimal place, not a short list.
 - **Ambiguity / single answer.** Each drawn line has two identifiable endpoints, so the set of
-  bonds is fixed. The prompt fixes the counting convention (each drawn bond once, including any
-  shown in both views), the output format and the precision. The "no other atom moves" clause
-  removes any argument about the water relaxing into the cavity left by the mutation.
+  bonds is fixed. The prompt fixes the counting convention (distinct bonds; one drawn in both
+  views counts once, not twice), the output format and the precision. The "no other atom moves"
+  clause removes any argument about the water relaxing into the cavity left by the mutation.
+- **WORDING_AMBIGUITY (raised and resolved).** The v1 counting sentence could be read as "once
+  per panel"; see the note under section 10. The current wording states the rule in one direction
+  only and leaves the question of whether any bond repeats to the solver.
 - **Is the answer in the publication?** No. The paper never counts the bonds in Figure 2, never
   discusses a Ser112Ala mutant and reports no such percentage. A reverse image search returns the
   paper, which does not contain the answer.
