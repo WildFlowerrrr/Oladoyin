@@ -1,6 +1,21 @@
 # Project Lumière (Life Sciences): Protein-ligand
 ## DXPS active site — Ser112Ala/Tyr98Phe and the hydrogen-bond network of the butyl PLThDP adduct
 
+> **RETIRED — do not submit.** The platform's model block solved this task twice: the
+> single-mutant version (v3, GTFA 12.5) and the double-mutant version (v4, GTFA 25.0).
+> The figure carries only eight drawn hydrogen bonds and one real discrimination, the
+> Ser112 backbone carbonyl versus its side-chain hydroxyl, and both revisions left that
+> discrimination intact while adding bookkeeping around it. A careful model absorbs that.
+>
+> **Methodological lesson, carried forward.** Single-pass pre-test runs failed to predict
+> the block both times, while the tool-assisted run predicted it correctly: on v3 the
+> tool-assisted Opus returned 12.5, exactly as the block did. Treat the tool-assisted run
+> as the submission gate, not as a human-solvability control. Single-pass failure is
+> necessary but not sufficient.
+>
+> The image, licence record and coordinate verification in this file remain accurate and
+> may be reused if a harder question is ever found for this figure.
+
 ### Blind pre-test before submission (image only, no source lookup)
 
 **Prompt v4** (section 10, as submitted). Single-pass runs: one look at the image, no cropping,
