@@ -78,3 +78,34 @@ uncertainty. Do not submit until this is settled. Ways to settle it:
 ## Status
 Closest candidate found. Image, licence and enumeration are sound; one label assignment
 blocks certification of the answer.
+
+## Way around the blocker: classify by the phosphate, not by main/side chain
+
+The ambiguous bond #11 is a contact to the **cofactor phosphate** whichever atom it
+reaches - Thr198 OG1 and Val197 N both bond a phosphate oxygen. So any classification
+framed on the phosphate is immune to the ambiguity, while still requiring all 16 bonds
+to be traced.
+
+Phosphate contacts (8): #3 Arg53 NH2, #4 W1, #6 Arg53 NH1, #7 Thr234 OG1, #9 Thr234 N,
+#10 Thr198 N, #11 (ambiguous, phosphate either way), #12 W3.
+Non-phosphate (8): #1 W1-Val36 O, #2 W1-Thr234 OG1, #5 W2-Tyr34 OH, #8 W2-PLP O3,
+#13 W3-Arg199 N, #14 W3-Asn175 ND2, #15 PLP N1-Glu170, #16 W3-Thr232 OG1.
+
+GTFA would be 8/16 = **50.0 %**.
+
+Caution before using it: 50.0 is a round number models drift toward - the single-pass
+Opus run produced exactly 50.0 on the water variant by a different route - so a correct
+answer here may be luck rather than competence. Test it, but treat a pass as weak
+evidence and a fail as weak evidence too. Consider instead a phosphate-based question
+whose answer is not a round fraction, for example restricting to phosphate contacts that
+do not involve a water: #3, #6, #7, #9, #10, #11 = 6/16 = 37.5 %.
+
+## Attempted resolution of bond #11, for the record
+Zooming to 3-4x on the full-resolution figure was not decisive. Thr198's side-chain OG1
+is clearly drawn (red stick, right of the label) and appears to have no dashed line
+reaching it, while a dash chain plainly terminates on a blue nitrogen - which would
+favour Val197 N and an answer of 31.3 %. But the dashes from the three phosphate oxygens
+overlap in projection in this region, so the apparent endpoint is not reliable. A proper
+projection fit (estimate the camera from several unambiguous atom positions against 9J0V,
+then test which candidate atom projects onto the observed endpoint) remains the only
+rigorous route.
