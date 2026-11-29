@@ -75,3 +75,24 @@ this remains a good fallback if the ReAV enumeration proves unstable.
 Gate submission on the **tool-assisted** pre-test run failing, not just the
 single-pass runs. Single-pass failure is necessary, not sufficient: it
 mispredicted the platform block twice on the DXPS task.
+
+## Wider sweep: Springer-family shortlist (screened, not inspected)
+
+The same caption screen over Nature Communications / Scientific Reports /
+Communications Biology gave 222 clean candidate figures (no docking, MD,
+AlphaFold, homology modelling or LigPlot in paper or caption). Best by score,
+kept as alternatives if the APE1 figure does not work out:
+
+- **PMC12217528**, 10.1038/s41467-025-60688-3, topoisomerase IV + delafloxacin.
+  Figs 7, 9, 10: magnesium coordination sphere with water-metal ion links and
+  electron density. Offers the coordination-versus-hydrogen-bond discrimination.
+- **PMC9666459**, 10.1038/s41598-022-24117-5, obelin. Fig 4 is a two-dimensional
+  hydrogen-bond network across two structures (PDB 8A9S, 7O3U).
+- **PMC12313940**, 10.1038/s41467-025-62387-5, Fl8CE20_II. Figs 2, 3: active site
+  with mutated residues highlighted.
+- **PMC11611611**, 10.1038/s41557-024-01603-z, AetD diiron enzyme. Fig 2.
+- **PMC8121805**, 10.1038/s41467-021-23152-6, ASH1L SET + AS-5 inhibitor. Fig 3,
+  with 2Fo-Fc density over the ligand.
+
+Full ranked list is reproducible with the screen described above; it was not
+kept, since it lives in the scratchpad.
