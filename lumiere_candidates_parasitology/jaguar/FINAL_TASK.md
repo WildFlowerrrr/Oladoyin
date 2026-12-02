@@ -113,3 +113,22 @@ v1 asked about panels b, c and d (GTFA 55). Opus and Sonnet failed it (26), but 
 - Panel d's length (~63-64 µm) is about 5% under the MSD lower bound for Oncicola (67 µm). Its width is in range and the authors measured 64.30 µm.
 - MSD calls the Oncicola life cycle "not completely known". The obligatory arthropod host is a phylum-level property of Acanthocephala, which the golden solution states.
 - A model that settles on "Oncicola or Physaloptera" for d still reaches 57, because both need 1 host.
+
+---
+
+## Platform result, prompt v2: BOTH BLOCKS FAIL
+
+| Block | Panel d read as | Answer |
+|---|---|---|
+| 1 | Toxascaris leonina (0) | 34 |
+| 2 | Toxascaris leonina (0) | 34 |
+
+Both failures come from misreading panel d, not from arithmetic or text recognition.
+- Block 1 measured d at ~62 x 48 um and noted that this fits Oncicola better than
+  Toxascaris. It then read the three envelopes as an ascarid inner vitelline layer,
+  and took "a direct life cycle counts 0" as a cue that d is the direct one.
+- Block 2 also measured d at ~63 x 49 um and briefly concluded Oncicola. It then
+  moved the acanthocephalan label to panel c ("V-shaped hooks"), noted c is not
+  asked about, and settled d as Toxascaris.
+The v2 changes worked as intended: the direct-cycle decoy, no 0/1/2 coverage
+check, and panel c kept as a visible look-alike.
