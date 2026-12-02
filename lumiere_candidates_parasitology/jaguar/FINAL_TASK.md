@@ -19,19 +19,19 @@
 
 ## Prompt
 
-Image 1 shows photomicrographs, labelled b to e, from faecal samples of free-ranging wild felids. Panels b, c and d each show a helminth egg; each panel carries its own scale bar.
+Image 1 shows photomicrographs, labelled b to e, from faecal samples of free-ranging wild felids; each panel carries its own scale bar.
 
-In a survey, 13 felids shed only the egg type shown in panel b, 20 shed only the egg type shown in panel c, and 29 shed only the egg type shown in panel d.
+In a survey, 17 felids shed only the egg type shown in panel b and 23 felids shed only the egg type shown in panel d.
 
-For each infection, count the number of intermediate hosts that the life cycle of the egg-producing parasite obligatorily requires before a felid can become infected. Paratenic hosts are not counted, and a direct life cycle counts 0.
+For each of these infections, count the number of intermediate hosts that the life cycle of the egg-producing parasite obligatorily requires before a felid can become infected. Paratenic hosts are not counted, and a direct life cycle counts 0.
 
-What is the total number of obligatory intermediate-host stages summed across these 62 infections? Report the answer as an integer (for example, 41).
+What is the total number of obligatory intermediate-host stages summed across these 40 infections? Report the answer as an integer (for example, 12).
 
 ---
 
 ## Ground truth final answer (GTFA)
 
-**55**
+**57**
 
 ## Answer format
 
@@ -40,6 +40,7 @@ Integer
 ---
 
 ## Image description
+
 
 The image is a four-panel composite of brightfield photomicrographs, labelled (b), (c), (d) and (e) in black bold type in the upper-left corner of each panel. Panels b and c form the top row and panels d and e the bottom row, separated by thin white borders. Each panel carries a black horizontal scale bar in its lower-right area with its value printed beneath it: "20 µm" in panels b, c and d, and "10 µm" in panel e. The bars differ in on-screen length (about 172, 160, 199 and 248 px respectively), so the panels are not at a common magnification.
 
@@ -55,32 +56,22 @@ Panel e shows a small spherical object, about 12 µm in diameter, with a thin do
 
 ## Golden solution
 
-**Step 1. Calibrate each panel against its own bar.** Panels b, c and d each carry a 20 µm bar, but the bars differ in length, so each egg is measured against its own panel:
+Step 1. Calibrate each panel against its own scale bar. Panels b and d each carry a 20 µm bar, but the bars differ in on-screen length, so each egg is measured against its own panel:
+$$\text{b} \approx 61 \times 33\ \mu\text{m}, \quad \text{d} \approx 63 \times 47\ \mu\text{m}$$
 
-$$
-\text{b: } \approx 61 \times 33\ \mu\text{m}, \qquad
-\text{c: } \approx 64 \times 56\ \mu\text{m}, \qquad
-\text{d: } \approx 63 \times 47\ \mu\text{m}.
-$$
+Step 2. Panel b is a Spirometra sp. egg (Diphyllobothriidae). It is elongate and asymmetrically ellipsoid with tapered poles, thin-shelled and smooth, and filled with undifferentiated vitelline cells. Its size of about $61 \times 33\ \mu\text{m}$ falls within the Spirometra range of $52$–$76 \times 30$–$44\ \mu\text{m}$. The life cycle obligatorily passes through a copepod (procercoid) and then a vertebrate second intermediate host (plerocercoid, or sparganum) before a felid can be infected; further vertebrates carrying spargana are paratenic. Obligatory intermediate hosts: $2$.
 
-**Step 2. Panel b — *Spirometra* sp. (Diphyllobothriidae).** The egg is elongate, asymmetrically ellipsoid with tapered poles, thin-shelled and smooth, and filled with undifferentiated vitelline cells. Its size, about $61 \times 33\ \mu\text{m}$, falls in the *Spirometra* range of $52$–$76 \times 30$–$44\ \mu\text{m}$. The life cycle obligatorily passes through a copepod (procercoid) and then a vertebrate second intermediate host (plerocercoid or sparganum) before a felid can be infected. Other vertebrates that carry spargana are paratenic. Obligatory intermediate hosts: $2$.
+Step 3. Panel d is an Oncicola sp. egg (Acanthocephala, Oligacanthorhynchidae). It is broadly oval with three distinct envelopes: an irregular outer layer, a thick translucent middle layer, and an inner membrane enclosing the embryo (acanthor). This multi-envelope structure identifies an acanthocephalan egg, not an ascarid egg. It also differs from the Toxocara cati egg in panel c, which has a single thick, pitted shell around an undivided cell. At about $63 \times 47\ \mu\text{m}$ it is far smaller and narrower than a Toxascaris leonina egg (about $80$–$90 \times 70$–$76\ \mu\text{m}$, a single thick smooth shell around an undivided zygote). It agrees with the Oncicola range of about $67$–$72 \times 43$–$50\ \mu\text{m}$ and with the authors' own measurement of $64.30 \times 46.68\ \mu\text{m}$. Every acanthocephalan life cycle obligatorily requires an arthropod intermediate host, in which the acanthor develops to the cystacanth. Vertebrates such as armadillos, lizards and birds act only as paratenic hosts. Obligatory intermediate hosts: $1$.
 
-**Step 3. Panel c — *Toxocara cati*.** The egg is subspherical and thick-shelled with a rough, pitted outer layer and a single undivided cell, about $64 \times 56\ \mu\text{m}$. *T. cati* has a direct cycle: the felid is infected by an embryonated egg, transmammary transfer or a paratenic host (rodent, bird), and paratenic hosts are excluded. Obligatory intermediate hosts: $0$.
+Step 4. Sum the obligatory intermediate-host stages across all infections:
+$$17 \times 2 + 23 \times 1 = 34 + 23 = 57$$
 
-**Step 4. Panel d — *Oncicola* sp. (Acanthocephala, Oligacanthorhynchidae).** The egg is broadly oval with three distinct envelopes: an irregular outer layer, a thick translucent middle layer and an inner membrane around a fully formed embryo (acanthor). This multi-envelope structure is diagnostic of an acanthocephalan egg. It is not an ascarid egg. At about $63 \times 47\ \mu\text{m}$ it is far smaller and narrower than a *Toxascaris leonina* egg (about $80$–$90 \times 70$–$76\ \mu\text{m}$, single thick smooth shell around an undivided zygote). It matches the *Oncicola* range of about $67$–$72 \times 43$–$50\ \mu\text{m}$ and the authors' own measurement of $64.30 \times 46.68\ \mu\text{m}$. Every acanthocephalan life cycle obligatorily requires an arthropod intermediate host, in which the acanthor develops to the cystacanth. Vertebrates such as armadillos, lizards and birds act only as paratenic hosts. Obligatory intermediate hosts: $1$.
-
-**Step 5. Sum across infections.**
-
-$$
-\underbrace{13 \times 2}_{\text{b}} + \underbrace{20 \times 0}_{\text{c}} + \underbrace{29 \times 1}_{\text{d}}
-= 26 + 0 + 29 = 55.
-$$
-
-**Final answer: $55$**
+Final answer: $57$
 
 ---
 
 ## References
+
 
 1. Uribe M, Payán E, Brabec J, Vélez J, Taubert A, Chaparro-Gutiérrez JJ, Hermosilla C. Intestinal Parasites of Neotropical Wild Jaguars, Pumas, Ocelots, and Jaguarundis in Colombia: Old Friends Brought Back from Oblivion and New Insights. *Pathogens* 2021; 10(7): 822. DOI 10.3390/pathogens10070822.
    *Sections used:* Figure 1 and its legend (egg identities and measured dimensions); Section 2.1, Copromicroscopical Evaluation; Section 3, Discussion (Oncicola in South American felids).
@@ -95,50 +86,30 @@ $$
 
 ## Distractors
 
-1. **26** — panel d misread as an ascarid (*Toxascaris* or *Toxocara*), counted 0.
-2. **84** — panel d misread as a second *Spirometra*-type cestode, counted 2.
-3. **29** — panel b misread as a direct-cycle egg (0), panel d correct.
-4. **42** — panel b counted as 1 intermediate host (single-host cestode), panel d correct.
-5. **75** — panel c counted as 1 (paratenic rodent host counted), others correct.
+1. **34**: panel d misread as an ascarid (Toxascaris or Toxocara) or hookworm, counted 0
+2. **80**: panel d misread as a second Spirometra-type cestode, counted 2
+3. **23**: panel b counted 0 (misread as a direct-cycle egg), panel d correct
+4. **40**: panel b counted as 1 intermediate host, panel d correct
+5. **17**: panel b counted as 1 and panel d counted 0
 
 ---
 
-## Blind-test record (image + prompt only, no web)
+## Blind-test record, prompt v2 (image + prompt only, no web)
+
+Hardened runs: each was told to zoom and measure, list at least three candidates per egg, argue against its first choice and check robustness before committing.
 
 | Run | Model | Panel d read as | Answer |
 |---|---|---|---|
-| A | Opus | *Toxascaris leonina* (0) | 26 |
-| B | Opus | *Toxascaris leonina* (0) | 26 |
-| C | Sonnet | hookworm / *Toxascaris* (0) | 26 |
+| A | Opus | Toxascaris leonina (0) | 34 |
+| B | Opus | Toxascaris leonina (0) | 34 |
+| C | Sonnet | Toxascaris leonina (0) | 34 |
 
-All three runs failed for the same reason: the panel d egg was read as a direct-cycle nematode (ascarid or hookworm) instead of an acanthocephalan. The Opus runs also overestimated its size (75–85 × 55–60 µm against the bar's ~63 × 47 µm). The failure comes from reading the image, not from arithmetic or text recognition.
+No run listed an acanthocephalan among its candidates for panel d. Both Opus runs measured d correctly (about 62-64 × 45-48 µm) and noted that this is smaller than Toxascaris, then overrode the size by contrasting d with the pitted Toxocara egg in panel c.
 
-## Known risks to disclose
+## Prompt v1 history
+v1 asked about panels b, c and d (GTFA 55). Opus and Sonnet failed it (26), but platform Block 1 answered 55 using prompt-structure inference (one panel each for 0, 1 and 2 hosts) and an Oncicola/Physaloptera class shortcut. v2 asks only about b and d, which removes the coverage cue and turns the direct-cycle rule into a decoy.
 
-- *Oncicola* panel d measures ~63–64 µm long, about 5% under the MSD lower bound of 67 µm. Width (47 µm) is in range, and the authors' own measurement (64.30 µm) matches.
-- MSD states the *Oncicola* life cycle is "not completely known". The obligatory arthropod host is a phylum-level property of Acanthocephala, which the golden solution states explicitly.
-- The source paper's title names *Spirometra*-relevant hosts but not *Oncicola*, so a model doing a reverse search would also need the figure legend.
-
----
-
-## RETIRED: platform Block 1 answered 55 (correct)
-
-The platform model reached 55 after a long, iterative inspection, swinging
-between readings several times:
-- panel c: Toxocara -> acanthocephalan ("six hook-like structures") -> back to
-  Toxocara (pitted shell, coiled larva);
-- panel d: Oncicola -> Toxascaris -> Oncicola, settled on the three-layer
-  shell, the hyaline middle zone and an anterior indentation on the inner
-  capsule read as the acanthor's rostellum.
-It also used two shortcuts that our blind runs did not:
-1. Prompt-structure inference: "the emphasis on excluding paratenic hosts and
-   counting direct life cycles as zero is a critical clue... a parasite with a
-   direct life cycle is present", then treating the three panels as covering
-   0, 1 and 2.
-2. Class-level invariance: its final label for d was "Oncicola / Physaloptera",
-   both 1 host, so it did not need to resolve the species.
-
-Our blind runs (Opus x2, Sonnet x1) each made 2 tool calls in ~20 s and
-committed to their first reading. The harness under-tests the platform, which
-deliberates far longer. Future blind runs must force multi-pass re-examination
-before a candidate is presented.
+## Known risks
+- Panel d's length (~63-64 µm) is about 5% under the MSD lower bound for Oncicola (67 µm). Its width is in range and the authors measured 64.30 µm.
+- MSD calls the Oncicola life cycle "not completely known". The obligatory arthropod host is a phylum-level property of Acanthocephala, which the golden solution states.
+- A model that settles on "Oncicola or Physaloptera" for d still reaches 57, because both need 1 host.
