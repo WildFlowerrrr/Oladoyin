@@ -51,3 +51,29 @@ A hookworm or ascarid reading of panel C gives **0**.
   is facultative/paratenic in most texts but not uniformly stated, so its count is
   not settled enough to use.
 - Confirm no panel label is contradicted by its bar (A and C both check out).
+
+## CORRECTION (post blind-test v1)
+Re-measured directly. **Both scale bars are 118-119 px for 50 um**, so panels A and
+C are at the SAME magnification (caption: all panels 400x). The earlier note of
+"168 px" for panel C was wrong, and prompt v1's sentence "The two panels are not at
+the same magnification" was false. Sentence removed in prompt v2.
+
+Re-measured panel C egg by PCA on the thresholded outline: **151 px x 77 px =
+63.7 x 32.5 um** (ratio ~1.95). Panel A egg ~62 x 52 um visible outline, round,
+thick pitted shell.
+
+### Known weakness to disclose
+63.7 um is **above** the textbook *Physaloptera* range (42-58 x 29-42 um) and
+overlaps *Ancylostoma tubaeforme* (55-75 x 34-47), though the egg is narrower than
+hookworm. The identification therefore rests on state and shell, not on size:
+the egg is **larvated** (packed with a coiled larva, no discrete blastomeres, no
+perivitelline clear space) inside a **thick, smooth shell**, and is elongate
+(ratio ~2.0). Hookworm eggs in fresh faeces are in the 4-8 cell morula stage with
+a thin shell and a clear space under it. The golden solution must argue from
+larvation and shell, and must NOT claim the size fits *Physaloptera*.
+
+### Blind test v1 (prompt v1) - BOTH FAILED
+- Run A: panel C read as *Spirometra* (2 hosts) -> **62**.
+- Run B: panel C read as hookworm, claimed "cleaved morula with polar clear
+  space" (0 hosts) -> **0**.
+Neither reached 31. Failures came from misidentifying the egg, not arithmetic.
