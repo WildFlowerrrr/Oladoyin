@@ -1,0 +1,7 @@
+Image 1 shows two photomicrographs, labelled a and b, from a faecal examination of a free-ranging wild carnivore. The scale bar in each panel represents 60 µm.
+
+In a survey of the same host species, 17 animals shed only the egg type marked by the arrow in panel a, and 22 animals shed only the egg type marked by the arrowheads in panel a.
+
+For each infection, count the number of intermediate hosts that the parasite's life cycle obligatorily requires before the definitive host can become infected. Paratenic hosts are not counted, and a direct life cycle counts 0.
+
+What is the total number of obligatory intermediate-host stages summed across these 39 infections? Report the answer as an integer (for example, 41).
