@@ -134,3 +134,36 @@ measurement, ~48 x 31 um against a 50 um bar, too small for *Ancylostoma*
 (55-75 x 34-47). A nematode reading gives 0, a spirurid reading 3.
 
 Blind runs on v4 in progress.
+
+## v4 blind results
+
+| Run | Answer | Panel E read as | Outcome |
+|---|---|---|---|
+| v4 B | **3** | *Physaloptera* sp. (spirurid, 1 host) | **FAIL** (GTFA 6) |
+| v4 A | pending | | |
+
+Run B measured panel E at "~50 x 26-27 um" and then called it a spirurid anyway.
+That is the canid failure mode exactly: the measurement is taken and overridden by
+the prior. It also read panel A as an ascarid rather than a hookworm, which does
+not matter because both are direct.
+
+## Panel E measured precisely (PCA on the segmented egg, panel E bar = 458 px)
+**49.2 x 25.3 um**
+
+| Candidate | Published size | Verdict |
+|---|---|---|
+| *Platynosomum fastosum* | 34-50 x 20-35 um | fits both axes |
+| *Physaloptera* spp. | 42-58 x **29-42** um | width 25.3 um below range - excluded |
+| *Ancylostoma* spp. | 55-75 x 34-47 um | excluded |
+| *Toxascaris leonina* | 75-85 um | excluded |
+
+The **width** is the load-bearing fact and it is measurable from the image against
+the panel's own bar, with no reference to the article - which satisfies the rule
+that the answer must come from the image.
+
+## Honest weakness to state in the write-up
+At maximum zoom the egg shows **no visible operculum**. *Platynosomum* eggs are
+operculate, but the lid is not resolved here. The golden solution therefore rests
+on size (especially the 25.3 um width), the amber-brown shell and the fully
+embryonated contents filling the shell - not on a lid the image does not show.
+Do not claim an operculum.
