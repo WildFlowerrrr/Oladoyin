@@ -118,3 +118,27 @@ All three runs failed for the same reason: the panel d egg was read as a direct-
 - *Oncicola* panel d measures ~63–64 µm long, about 5% under the MSD lower bound of 67 µm. Width (47 µm) is in range, and the authors' own measurement (64.30 µm) matches.
 - MSD states the *Oncicola* life cycle is "not completely known". The obligatory arthropod host is a phylum-level property of Acanthocephala, which the golden solution states explicitly.
 - The source paper's title names *Spirometra*-relevant hosts but not *Oncicola*, so a model doing a reverse search would also need the figure legend.
+
+---
+
+## RETIRED: platform Block 1 answered 55 (correct)
+
+The platform model reached 55 after a long, iterative inspection, swinging
+between readings several times:
+- panel c: Toxocara -> acanthocephalan ("six hook-like structures") -> back to
+  Toxocara (pitted shell, coiled larva);
+- panel d: Oncicola -> Toxascaris -> Oncicola, settled on the three-layer
+  shell, the hyaline middle zone and an anterior indentation on the inner
+  capsule read as the acanthor's rostellum.
+It also used two shortcuts that our blind runs did not:
+1. Prompt-structure inference: "the emphasis on excluding paratenic hosts and
+   counting direct life cycles as zero is a critical clue... a parasite with a
+   direct life cycle is present", then treating the three panels as covering
+   0, 1 and 2.
+2. Class-level invariance: its final label for d was "Oncicola / Physaloptera",
+   both 1 host, so it did not need to resolve the species.
+
+Our blind runs (Opus x2, Sonnet x1) each made 2 tool calls in ~20 s and
+committed to their first reading. The harness under-tests the platform, which
+deliberates far longer. Future blind runs must force multi-pass re-examination
+before a candidate is presented.
