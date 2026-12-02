@@ -1,0 +1,17 @@
+Principle: for each infection, count the intermediate hosts (IH) that the parasite's life cycle obligatorily requires before a cat can be infected (paratenic hosts are not counted), then sum across the 29 infections. The identities come from the image: each object measured against its own panel's 50 $\mu$m bar, since the panels are at different magnifications, together with shell structure and contents.
+
+Step 1: Panel A (26 cats). Measured against its own bar the object is about $60 \times 48\ \mu$m. It has a single thin smooth shell with no sculpturing, no polar plugs and no operculum, and a dark granular mass retracted from the shell leaving a clear space at the poles. This is an ascaridoid or strongylid nematode egg of the cat: Toxocara cati, Toxascaris leonina or Ancylostoma sp. The species does not matter, because every one of them has a direct life cycle, the cat being infected by ingesting the embryonated egg or infective larva. Rodent and earthworm hosts are paratenic and are excluded by the question. Obligatory IH $= 0$, so $26 \times 0 = 0$.
+
+Step 2: Panel E (3 cats). This is the critical call, and it rests on measurement rather than on first impression. The object looks larger on the page than the egg in panel A, but only because panel E is at roughly twice the magnification: its 50 $\mu$m bar is about 458 px against about 213 px in panel A. Measured against its own bar the object is about $49 \times 25\ \mu$m, an elongate ellipse.
+
+Three observations together identify it. First, length: at about $49\ \mu$m it is far too short for any ascaridoid egg of a cat (Toxocara cati about $65-75\ \mu$m, Toxascaris leonina about $75-85\ \mu$m) and too short and narrow for Ancylostoma spp. ($55-75 \times 34-47\ \mu$m). Second, width: at about $25\ \mu$m it lies at or below the lower bound of Physaloptera spp. ($42-58 \times 29-42\ \mu$m), the one nematode of cats whose egg is both small and smooth-shelled, and comfortably inside Platynosomum fastosum ($34-50 \times 20-35\ \mu$m). Third, contents: the interior is filled to both poles by a single convoluted mass with no clear perivitelline space, as expected of a fluke egg passed fully embryonated and containing a miracidium, rather than the clear polar space left by a coiled nematode larva.
+
+Taken together, a thin-shelled, amber-brown, fully embryonated egg of about $49 \times 25\ \mu$m recovered from a cat is the egg of Platynosomum fastosum, the cat liver fluke.
+
+Step 3: Life cycle of Platynosomum fastosum. The egg must first be eaten by a terrestrial snail, the first intermediate host, in which cercariae develop. Cercariae then pass to a terrestrial isopod, the second intermediate host, in which metacercariae form. Lizards, geckos and toads that eat infected isopods are paratenic hosts and are not counted. Obligatory IH $= 2$, so $3 \times 2 = 6$.
+
+Step 4: Sum. $0 + 6 = 6$.
+
+Check: reading panel E as a spirurid such as Physaloptera, which needs one insect intermediate host, gives $0 + 3 = 3$; reading it as a direct-cycle nematode gives $0$.
+
+Final answer: 6
