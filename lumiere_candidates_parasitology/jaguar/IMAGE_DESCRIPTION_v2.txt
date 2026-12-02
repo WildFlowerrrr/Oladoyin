@@ -1,0 +1,9 @@
+The image is a composite of four brightfield photomicrographs arranged in two rows and separated by thin white borders. Each panel is identified by a bold black lowercase letter in parentheses: (b) and (c) in the top row, (d) and (e) in the bottom row. Each panel contains a black horizontal scale bar near its bottom edge with its value printed beneath it: "20 µm" in panels b, c and d, and "10 µm" in panel e. The drawn length of the 20 µm bar differs between panels b, c and d.
+
+Panel b shows a single elongate, asymmetrically ellipsoid object with one end more pointed than the other. Its wall is thin and smooth, outlined by a sharp dark line with a faint blue-green fringe, and its interior is filled with brownish granular material and rounded globules concentrated towards the periphery. The background is pale grey with out-of-focus debris.
+
+Panel c shows a broadly oval to nearly round object with a thick yellow-brown wall whose outer surface is uneven and granular. Clumps of pale debris cling to the outer surface, particularly on the left and lower right. The interior is a tan mass crossed by faint streaks that radiate from a darker central region. A small, refractile, angular particle lies at the upper right of the panel.
+
+Panel d shows a broadly oval object in which several concentric layers are visible: an irregular, slightly rough outer layer with adherent material at its upper and lower margins, a wide, smooth, translucent middle layer, and a thinner inner membrane enclosing a pale, coarsely folded internal mass. The background grades from pale grey on the left to orange-brown on the right.
+
+Panel e shows a single small spherical object with a thin, double-contoured wall showing purple-blue fringes and finely granular contents, on a plain grey background.

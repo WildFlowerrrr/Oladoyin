@@ -41,16 +41,15 @@ Integer
 
 ## Image description
 
+The image is a composite of four brightfield photomicrographs arranged in two rows and separated by thin white borders. Each panel is identified by a bold black lowercase letter in parentheses: (b) and (c) in the top row, (d) and (e) in the bottom row. Each panel contains a black horizontal scale bar near its bottom edge with its value printed beneath it: "20 µm" in panels b, c and d, and "10 µm" in panel e. The drawn length of the 20 µm bar differs between panels b, c and d.
 
-The image is a four-panel composite of brightfield photomicrographs, labelled (b), (c), (d) and (e) in black bold type in the upper-left corner of each panel. Panels b and c form the top row and panels d and e the bottom row, separated by thin white borders. Each panel carries a black horizontal scale bar in its lower-right area with its value printed beneath it: "20 µm" in panels b, c and d, and "10 µm" in panel e. The bars differ in on-screen length (about 172, 160, 199 and 248 px respectively), so the panels are not at a common magnification.
+Panel b shows a single elongate, asymmetrically ellipsoid object with one end more pointed than the other. Its wall is thin and smooth, outlined by a sharp dark line with a faint blue-green fringe, and its interior is filled with brownish granular material and rounded globules concentrated towards the periphery. The background is pale grey with out-of-focus debris.
 
-Panel b shows a single elongate, asymmetrically ellipsoid object, about 61 × 33 µm by its scale bar, with one end more pointed than the other. Its wall is thin, smooth and outlined by a sharp dark line with a faint blue-green refractive fringe, and the interior is filled with brownish granular material and rounded globules arranged towards the periphery. The background is pale grey with out-of-focus debris.
+Panel c shows a broadly oval to nearly round object with a thick yellow-brown wall whose outer surface is uneven and granular. Clumps of pale debris cling to the outer surface, particularly on the left and lower right. The interior is a tan mass crossed by faint streaks that radiate from a darker central region. A small, refractile, angular particle lies at the upper right of the panel.
 
-Panel c shows a broadly oval to subspherical object, about 64 × 56 µm, with a thick yellow-brown wall whose outer surface is uneven and granular. Clumps of pale debris cling to the outer surface, particularly on the left and lower right. The interior is a uniform tan mass with faint radiating streaks. A small refractile angular particle lies at the upper right.
+Panel d shows a broadly oval object in which several concentric layers are visible: an irregular, slightly rough outer layer with adherent material at its upper and lower margins, a wide, smooth, translucent middle layer, and a thinner inner membrane enclosing a pale, coarsely folded internal mass. The background grades from pale grey on the left to orange-brown on the right.
 
-Panel d shows a broadly oval object, about 63 × 47 µm, in which several concentric envelopes are visible: an irregular, slightly rough outer layer with adherent material at its upper and lower margins, a wide, smooth, translucent middle layer, and a thinner inner membrane enclosing a pale, coarsely folded internal mass. The background grades from pale grey on the left to orange-brown on the right.
-
-Panel e shows a small spherical object, about 12 µm in diameter, with a thin double-contoured wall showing purple-blue fringes and finely granular contents.
+Panel e shows a single small spherical object with a thin, double-contoured wall showing purple-blue fringes and finely granular contents, on a plain grey background.
 
 ---
 
