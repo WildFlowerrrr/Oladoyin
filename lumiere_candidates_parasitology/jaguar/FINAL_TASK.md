@@ -7,8 +7,8 @@
 **Image origin:** Published figure, light micrographs (brightfield)
 
 **Title of source:** Intestinal Parasites of Neotropical Wild Jaguars, Pumas, Ocelots, and Jaguarundis in Colombia: Old Friends Brought Back from Oblivion and New Insights
-**Journal / year:** Pathogens 2021, 10(7), 822
-**DOI:** 10.3390/pathogens10070822
+**Journal / year:** Pathogens (MDPI), 2021, Volume 10, Issue 7, Article 822. Published 30 June 2021.
+**DOI:** https://doi.org/10.3390/pathogens10070822
 **PMCID:** PMC8308835
 **Licence:** CC BY 4.0
 **Image source URL:** https://mdpi-res.com/pathogens/pathogens-10-00822/article_deploy/html/images/pathogens-10-00822-g001.png
@@ -72,7 +72,7 @@ Final answer: $57$
 ## References
 
 
-1. Uribe M, Payán E, Brabec J, Vélez J, Taubert A, Chaparro-Gutiérrez JJ, Hermosilla C. Intestinal Parasites of Neotropical Wild Jaguars, Pumas, Ocelots, and Jaguarundis in Colombia: Old Friends Brought Back from Oblivion and New Insights. *Pathogens* 2021; 10(7): 822. DOI 10.3390/pathogens10070822.
+1. Uribe M, Payán E, Brabec J, Vélez J, Taubert A, Chaparro-Gutiérrez JJ, Hermosilla C. Intestinal Parasites of Neotropical Wild Jaguars, Pumas, Ocelots, and Jaguarundis in Colombia: Old Friends Brought Back from Oblivion and New Insights. Pathogens (MDPI). 2021;10(7):822. Published 30 June 2021. https://doi.org/10.3390/pathogens10070822
    *Sections used:* Figure 1 and its legend (egg identities and measured dimensions); Section 2.1, Copromicroscopical Evaluation; Section 3, Discussion (Oncicola in South American felids).
 2. MSD Veterinary Manual (Professional). Acanthocephalans in Small Animals. https://www.msdvetmanual.com/digestive-system/gastrointestinal-parasites-of-small-animals/acanthocephalans-in-small-animals
    *Sections used:* *Oncicola* spp. — egg dimensions (43–50 × 67–72 µm, thick-shelled, embryonated) and life cycle (arthropod intermediate host; lizards, birds and armadillos as paratenic hosts).
