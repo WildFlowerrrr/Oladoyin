@@ -1,0 +1,64 @@
+# Candidate: Jatai dogs & cats, Figure 1 — Lumiere Microbiology (parasitology)
+
+## Status
+Found, verified, prompt v2 written. **Blind tests incomplete** — the Opus 5-hour
+rate limit cut all three v2 runs. Re-run before presenting.
+
+## Source
+- Prevalence of Intestinal Parasites, Risk Factors and Zoonotic Aspects in Dog and Cat
+  Populations from Goias, Brazil.
+- Veterinary Sciences 2023, 10(8), 492. DOI 10.3390/vetsci10080492. PMC10459326.
+- Licence: CC BY 4.0 (MDPI). Published 2023 (<= 31 Dec 2025).
+- Image: **Figure 1, whole and unmodified**, 2961 x 1198 px.
+  mdpi-res.com/vetsci/vetsci-10-00492/article_deploy/html/images/vetsci-10-00492-g001.png
+  No crop, so the licence statement needs no modification note.
+
+## Panels, verified against their own scale bars
+| Panel | Caption | Bar | Measured | Obligatory IH |
+|---|---|---|---|---|
+| A | *Ancylostoma* spp. egg | 50 um (213 px) | ~60 x 49 um | 0 (direct) |
+| B | *Toxocara* spp. egg | 50 um (264 px) | ~85 um | 0 (paratenic only) |
+| C | *Trichuris vulpis* egg | 50 um (318 px) | ~70 x 38 um | 0 |
+| D | *Dipylidium caninum* ovigerous capsule | 50 um (84 px) | ~150 um | **1** (flea) |
+| E | *Platynosomum fastosum* egg | 50 um (458 px) | **~48 x 31 um** | **2** (snail, then isopod; lizards paratenic) |
+| F | *Giardia* spp. cyst | 20 um (312 px) | ~11 um | 0 |
+| G | *Cystoisospora* spp. oocyst | 40 um (320 px) | ~23 um | 0 |
+| H | *Entamoeba* spp. cyst | 40 um (267 px) | **~17 um** | 0 |
+
+Every label is consistent with its bar. Panel H was checked specifically because a
+blind run called it a taeniid; at ~17 um it cannot be one (taeniid eggs 30-40 um).
+
+## Counts (the paper's own, Tables 1 and 3; dogs n=359 + cats n=55)
+A 132 (106+26) · B 29 (27+2) · C 6 · D 26 (22+4) · E 3 · F 14 (12+2) · G 33 (17+16) · H 3
+Total 246 infections.
+
+## GTFA
+**32** = D 26 x 1 + E 3 x 2. All other panels contribute 0.
+
+## The trap (the canid pattern)
+Panel E is at the highest magnification in the figure: its 50 um bar is 458 px against
+213 px in panel A. The *Platynosomum* egg is therefore **441 px wide on the page versus
+256 px for the hookworm in panel A** — it looks much the larger while actually being the
+smaller (~48 um vs ~60 um). A pale, smooth, non-operculate egg packed with granular
+contents reads as a hookworm or ascarid on morphology; only its size against its own bar
+rules those out (*Ancylostoma* 55-75 x 34-47, *Toxascaris* 75-85). Misreading it as a
+direct-cycle nematode scores 0 instead of 2 and gives **26**.
+
+## Blind-test results so far
+**Prompt v1** (did NOT state the bar values) — both runs failed, but the prompt was defective:
+- Run 1: **29**. Read E as *Toxascaris leonina* (0, the intended trap) and H as a taeniid (1).
+- Run 2: **63**. Read F as *Platynosomum* (2) and H as a taeniid (1).
+
+Run 2 exposed the defect: it wrote "the bars are internally consistent with a common
+~50 um value" — it had to assume, because **the bar values appear only in the caption,
+not on the image**. The accepted canid figure prints "20 um" under each bar; this one does
+not. So v1 was not solvable from the image alone (breaks requirement 8).
+
+**Prompt v2** (states the bar lengths, per the brief's "State the scale bars") is in
+`prompt_v2.txt`. Its three runs were killed by the rate limit. RE-RUN ALL THREE.
+
+## Risk to watch on re-run
+The likeliest misreading of panel E is *Spirometra* (a diphyllobothriid), which also
+requires 2 intermediate hosts and so scores the same. That error does not flip the answer.
+The flip only happens when E is read as a nematode egg. If every re-run returns 32, discard
+the candidate per the brief's rule.
