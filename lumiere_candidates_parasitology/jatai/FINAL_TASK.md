@@ -62,3 +62,46 @@ width at or below *Physaloptera*'s lower bound; contents filling the shell to bo
 poles with no clear perivitelline space; and the authors' own identification of
 *Platynosomum fastosum*, a fluke they report in 3 of 55 cats and which is common
 in Brazilian cats. Do not claim a visible operculum.
+
+---
+
+# RETIRED — Block 1 solved it (answered 6)
+
+Block 1 returned the correct 6, so the task fails the section 9 bar.
+
+**How it got there:** it identified panel E as *Spirometra* (a diphyllobothriid
+cestode), not *Platynosomum*. Wrong organism — it measured 51.3 x 27.1 um, far
+below *Spirometra*'s 60-70 um — but *Spirometra* also requires **2** obligatory
+intermediate hosts (copepod, then vertebrate), so it scored 2 and reached 6.
+
+**Why no version of this figure can work.** The trap must flip the *number*.
+Panel E's true identity is a fluke requiring 2 hosts, and every plausible
+misreading in that visual space also requires 2:
+
+| Misreading | Obligatory IH | Flips the answer? |
+|---|---|---|
+| *Spirometra* (what Block 1 chose) | 2 | no |
+| *Alaria*, *Opisthorchis*, any small operculate fluke | 2 | no |
+| *Physaloptera* / spirurid (what all 3 Opus runs chose) | 1 | yes |
+| hookworm / ascarid | 0 | yes |
+
+The weaker Opus runs took the nematode route and failed; the stronger platform
+block took the cestode route and scored the same as the truth. This was recorded
+as the known risk before submission and it is what happened.
+
+## The corrected criterion for the next search
+
+**The true taxon and its most likely look-alike must differ in obligatory host
+count.** That is why the accepted canid task works: *Lagochilascaris* (1, rodent
+IH) is read as *Toxocara* (0, direct), so the prior gives a different number.
+
+Target the reverse of what failed here: a figure whose confirmed taxon is a
+**spirurid with one insect intermediate host** - *Physaloptera*, *Gongylonema*,
+*Protospirura*, *Spirocerca* - sitting beside direct-cycle nematodes. Models
+read small smooth thick-shelled larvated eggs as hookworm or ascarid (0), which
+flips 1 to 0. Other pairs with the same property:
+- *Macracanthorhynchus* / *Moniliformis* (1, beetle) read as *Ascaris* (0)
+- a taeniid (1) read as a coccidian oocyst (0)
+
+Avoid any pair where the truth is a trematode or diphyllobothriid, because the
+default guess for such an egg is already 2.
