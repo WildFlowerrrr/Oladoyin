@@ -62,3 +62,38 @@ The likeliest misreading of panel E is *Spirometra* (a diphyllobothriid), which 
 requires 2 intermediate hosts and so scores the same. That error does not flip the answer.
 The flip only happens when E is read as a nematode egg. If every re-run returns 32, discard
 the candidate per the brief's rule.
+
+## v2 blind result: SOLVED (32) — configuration retired
+
+| Run | Prompt | Answer | Outcome |
+|---|---|---|---|
+| 1 | v1 (no bar values) | 29 | fail, but prompt was defective |
+| 2 | v1 (no bar values) | 63 | fail, but prompt was defective |
+| 3 | v2 (bar values stated) | **32** | **correct — v2 retired** |
+
+Run 3 reached the right number by two errors that cancelled:
+- panel E read as *Physaloptera* (spirurid, 1 host) instead of *Platynosomum* (2): -3
+- panel H read as a taeniid (1) instead of *Entamoeba* (0): +3
+
+26 + 3 + 3 = 32. Right answer, wrong biology. All three runs so far have called
+panel H a taeniid; run 3 even noted H measures ~18 um against its 40 um bar,
+"below the usual 30-40 um", and overrode its own measurement anyway.
+
+The cancellation is only possible because panels E and H both have n = 3.
+
+## v3: cats-only counts, to remove the cancellation
+`prompt_v3.txt`. Same image, unmodified. Counts from Table 3 alone (55 cats):
+A 26, B 2, C 0, D 4, E 3, F 2, G 16, H 0 — 53 infections.
+
+**GTFA 10** = D 4 x 1 + E 3 x 2.
+
+*Entamoeba* has zero cat positives, so the persistent H-as-taeniid misreading now
+multiplies by zero and cannot rescue a wrong reading of E. Reading E as a
+direct-cycle nematode gives 4; as a spirurid, 7; only the fluke reading gives 10.
+
+Known weakness: panels C and H carry zero counts, so although every panel is
+scored, two contribute nothing. If a checker treats that as "not scored"
+(the brief rejects panels left in the image but unused), crop to the bottom row
+(E, F, G, H; 2961 x 599, still full width) and accept the smaller answer.
+
+Blind runs on v3 are in progress.
