@@ -1,0 +1,7 @@
+Image 1 shows two photomicrographs, labelled A and E, of parasite elements recovered by coproparasitological examination from the faeces of domestic cats. Each panel carries its own scale bar, and in both panels the bar represents 50 um. The two panels are not at the same magnification.
+
+Among the cats examined, 26 were positive for the organism shown in panel A and 3 were positive for the organism shown in panel E, giving 29 infections in total.
+
+For each infection, count the number of intermediate hosts that the life cycle of the organism shown in that panel obligatorily requires before a cat can become infected. Paratenic hosts are not counted, and a direct life cycle counts 0.
+
+What is the total number of obligatory intermediate-host stages summed across these 29 infections? Report the answer as an integer (for example, 41).

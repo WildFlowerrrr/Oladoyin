@@ -97,3 +97,40 @@ scored, two contribute nothing. If a checker treats that as "not scored"
 (E, F, G, H; 2961 x 599, still full width) and accept the smaller answer.
 
 Blind runs on v3 are in progress.
+
+## v3 blind result: SOLVED 2/2 (both runs 10) — configuration retired
+
+| Run | Answer | Panel E read as |
+|---|---|---|
+| v3 A | **10** | *Platynosomum* (correct) |
+| v3 B | **10** | *Platynosomum* (correct) |
+
+Both runs identified panel E correctly, and both said why in their own words:
+- run B: "the only trematode in the panel"
+- run A: "also fits the panel ordering nematodes A-C, cestode D, trematode E,
+  protozoa F-H"
+
+**This is the structural lesson.** An eight-panel survey plate is laid out as a
+taxonomic series, so it advertises that one panel must be the fluke. The models
+reached *Platynosomum* by elimination from the figure's own composition; the size
+measurement was never the binding constraint. Zero-count panels did not help,
+because the giveaway is the layout, not the arithmetic.
+
+This is why the accepted canid task uploaded only **two** panels.
+
+## v4: two-panel crop (A and E)
+`Image1_AE_crop.png` (740 x 1198; each panel 740 x 599, comparable to the accepted
+canid upload's ~709 x 632 per panel). `prompt_v4.txt`.
+
+Licence statement needs the modification note:
+"Figure 1, modified: cropped to panels A and E (panels B-D and F-H omitted). No
+other changes."
+
+Counts (Table 3, cats): A 26, E 3 — 29 infections. **GTFA 6** = 26 x 0 + 3 x 2.
+
+With only a hookworm and the fluke egg present there is no taxonomic series to
+read off and no "only trematode here" shortcut; panel E has to stand on its own
+measurement, ~48 x 31 um against a 50 um bar, too small for *Ancylostoma*
+(55-75 x 34-47). A nematode reading gives 0, a spirurid reading 3.
+
+Blind runs on v4 in progress.
