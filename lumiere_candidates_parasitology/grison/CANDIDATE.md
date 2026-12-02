@@ -29,3 +29,12 @@
 
 Panel b's capillariid is deliberately not asked about: some capillariids of
 carnivores need an earthworm, so its count is not settled.
+
+## RETIRED - blind run A answered 17 (correct)
+It identified the arrowed egg as D. renale from size (61 x 41 um), barrel shape
+and pitted brown shell, and gave the correct oligochaete intermediate host. The
+egg is a textbook image, and the model's prior on mustelids as D. renale hosts
+helped. Lesson: an egg that passes the size gate cleanly is, for the same reason,
+easy to identify. The workable zone is narrow: the egg must be defensible by
+measurement yet resemble a common look-alike closely enough that a model's prior
+wins.
