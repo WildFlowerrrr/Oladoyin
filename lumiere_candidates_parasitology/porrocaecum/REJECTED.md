@@ -1,0 +1,1 @@
+Rejected: Parasitology 2023 (PMC10090598) Fig 3, CC BY. Caption says all bars 10 um, but measured against bars Syngamus (b) ~55 um vs caption 80, Porrocaecum (d) ~77 vs 97; bars unreliable. Capillaria (c) shows no plugs.
