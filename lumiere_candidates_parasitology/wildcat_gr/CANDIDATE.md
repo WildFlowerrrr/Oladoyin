@@ -13,3 +13,11 @@
 | C | Sonnet | opisthorchiid trematode (2) | 50 |
 Run B used two prompt cues: distractor 12 equalled the example number ("12") and the paratenic-host clause "suits a Physaloptera cycle".
 v2: example changed to 27, paratenic sentence removed ("obligatorily" already excludes paratenic hosts).
+
+## v2 blind runs (Opus x3)
+| Run | D read as | Answer |
+|---|---|---|
+| A | spirurid (Cylicospirura/Physaloptera) (1) | 31 (correct) |
+| C | Physaloptera (1) | 31 (correct) |
+| B | pending at time of writing | |
+Verdict: REJECTED. Opus recognises the larvated spirurid egg in most runs, and every spirurid reading gives 1 (class-invariant), so the trap is too weak.
