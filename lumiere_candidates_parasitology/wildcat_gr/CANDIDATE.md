@@ -19,5 +19,5 @@ v2: example changed to 27, paratenic sentence removed ("obligatorily" already ex
 |---|---|---|
 | A | spirurid (Cylicospirura/Physaloptera) (1) | 31 (correct) |
 | C | Physaloptera (1) | 31 (correct) |
-| B | pending at time of writing | |
+| B | spirurid (1) | 31 (correct) |
 Verdict: REJECTED. Opus recognises the larvated spirurid egg in most runs, and every spirurid reading gives 1 (class-invariant), so the trap is too weak.
