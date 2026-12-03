@@ -1,3 +1,5 @@
+# DEAD: this figure was already submitted and rejected on the platform (see ../LESSONS.md). Do not reuse.
+
 # Project Lumière task: Wild felid helminth eggs (Cylicospirura / Spirometra)
 
 ## Platform fields
