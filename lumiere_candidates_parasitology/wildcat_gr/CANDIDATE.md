@@ -4,3 +4,12 @@
 - Caption: A Spirometra + Alaria alata; B Taenia taeniaeformis; C Toxocara canis + Spirometra; D Cylicospirura spp.; E Cystoisospora; F Spirometra + Capillaria aerophila; G Sarcocystis (5 um bar); H Opisthorchis felineus + Spirometra; I Mesocestoides + Isospora. Bars 20 um unless noted.
 - Panel D: bar 212 px (full res) = 20 um; egg ~45 x 21 um, thin clear shell, larvated. Reported Cylicospirura eggs 29-45 x 13-30 um (TroCCAP; Ibba et al. 2014 JFMS cat case ~45 x 15 um; PMC5361989 40 x 30 um).
 - Prompt v1: D (19) + B (12). GTFA 19x1 + 12x1 = 31. Main distractor 12 (D read as direct-cycle).
+
+## v1 blind runs
+| Run | Model | D read as | Answer |
+|---|---|---|---|
+| A | Opus | Strongyloides (0) | 12 |
+| B | Opus | Physaloptera (1) | 31 (correct) |
+| C | Sonnet | opisthorchiid trematode (2) | 50 |
+Run B used two prompt cues: distractor 12 equalled the example number ("12") and the paratenic-host clause "suits a Physaloptera cycle".
+v2: example changed to 27, paratenic sentence removed ("obligatorily" already excludes paratenic hosts).
