@@ -1,0 +1,6 @@
+# Candidate: European wildcat endoparasites, Greece (Pathogens 2021, Fig 14)
+- Source: "Endoparasites of European Wildcats (Felis silvestris) in Greece". Pathogens 2021;10(5):594. https://doi.org/10.3390/pathogens10050594 ; PMC8153176. CC BY 4.0.
+- Image: https://mdpi-res.com/pathogens/pathogens-10-00594/article_deploy/html/images/pathogens-10-00594-g014.png (2957x2429, 5.2 MB) -> Image1.png downscaled only to 2000x1643 (3.2 MB).
+- Caption: A Spirometra + Alaria alata; B Taenia taeniaeformis; C Toxocara canis + Spirometra; D Cylicospirura spp.; E Cystoisospora; F Spirometra + Capillaria aerophila; G Sarcocystis (5 um bar); H Opisthorchis felineus + Spirometra; I Mesocestoides + Isospora. Bars 20 um unless noted.
+- Panel D: bar 212 px (full res) = 20 um; egg ~45 x 21 um, thin clear shell, larvated. Reported Cylicospirura eggs 29-45 x 13-30 um (TroCCAP; Ibba et al. 2014 JFMS cat case ~45 x 15 um; PMC5361989 40 x 30 um).
+- Prompt v1: D (19) + B (12). GTFA 19x1 + 12x1 = 31. Main distractor 12 (D read as direct-cycle).

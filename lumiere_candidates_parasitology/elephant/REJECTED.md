@@ -1,0 +1,1 @@
+Rejected: Vet Sci 2025 (PMC12737649) Fig 2 has no scale bars. Parasit Vectors 2020 (PMC7081694) Fig 3: CC BY, 50 um bars, but trematode eggs e,f are obvious trematodes and a-d strongylids; no look-alike trap.
