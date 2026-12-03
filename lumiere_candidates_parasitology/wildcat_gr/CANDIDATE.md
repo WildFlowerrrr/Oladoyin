@@ -21,3 +21,8 @@ v2: example changed to 27, paratenic sentence removed ("obligatorily" already ex
 | C | Physaloptera (1) | 31 (correct) |
 | B | spirurid (1) | 31 (correct) |
 Verdict: REJECTED. Opus recognises the larvated spirurid egg in most runs, and every spirurid reading gives 1 (class-invariant), so the trap is too weak.
+
+## v3 (tightened on observed Opus weakness)
+An Opus v2 run called the Spirometra eggs in C, F and H "hookworm-type". v3 asks about D (Cylicospirura, 1) and the arrowhead egg in F
+(Spirometra, 2; ~56 x 36 um vs Spirometra 52-76 x 30-44; contents fill the shell, no clear space as around a hookworm morula).
+GTFA 19x1 + 12x2 = 43. Distractors: 19 (F as hookworm), 24 (D direct), 0 (both direct), 38 (D trematode, F hookworm), 31 (F counted 1).
