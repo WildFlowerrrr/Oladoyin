@@ -1,0 +1,5 @@
+Four dematiaceous moulds were isolated from four patients with fungal keratitis. Image 1 shows lactophenol cotton blue preparations of the four isolates, one per quadrant.
+
+Identify the genus of each isolate.
+
+Answer as an ordered list of four genus names in the order top-left, top-right, bottom-right, bottom-left (for example, Fusarium, Aspergillus, Cladosporium, Exophiala).

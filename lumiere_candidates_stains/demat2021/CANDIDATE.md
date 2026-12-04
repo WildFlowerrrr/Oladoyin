@@ -1,0 +1,1 @@
+J Fungi 2021;7(4):273 Fig10 doi 10.3390/jof7040273 PMC8066744 CC BY. Clockwise from TL: Curvularia, Bipolaris, Alternaria, Exserohilum. Image https://mdpi-res.com/jof/jof-07-00273/article_deploy/html/images/jof-07-00273-g010.png 3000x2378 -> 2000x1585
