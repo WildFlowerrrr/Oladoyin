@@ -7,3 +7,7 @@
 - GTFA: amphotericin B (Mucorales: voriconazole intrinsically inactive; F. solani SC: echinocandins inactive, posaconazole/isavuconazole poor).
 - Main trap: A misread as Aspergillus -> voriconazole.
 - Distractors: voriconazole, posaconazole, isavuconazole, caspofungin, itraconazole.
+
+## v1 blind runs (Opus x3)
+A: Syncephalastrum -> amphotericin B (correct); B: Aspergillus -> voriconazole (fail); C: Syncephalastrum -> amphotericin B (correct).
+Solvers cited the "necrotic soft-tissue lesion" setting as support for Mucorales. v2 removes the clinical setting ("a single clinical specimen").
