@@ -16,3 +16,6 @@ Human reviewer
 Model behaviour
 - With a well-known figure, the platform model can recall the caption. Prefer recent / obscure figures
   (2025-2026, small journals) whose captions are unlikely to be memorised.
+
+Source date
+- Publication year must be 2025 or earlier (no 2026 papers). Prefer 2025 for low caption recall.

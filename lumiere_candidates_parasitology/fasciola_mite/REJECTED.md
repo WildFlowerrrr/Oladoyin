@@ -1,0 +1,1 @@
+Rejected: IJP-DDR 2025 Fig 8 (CC BY) mixes micrographs with a qPCR plot, a Wikimedia Commons photo (panel F, banned source) and sequencing; every panel must be scored and the image used unedited. Only 4 micrograph panels.
