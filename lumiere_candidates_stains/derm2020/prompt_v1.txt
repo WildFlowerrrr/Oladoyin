@@ -1,0 +1,5 @@
+Hair samples from three cats with skin lesions each grew a single dermatophyte. Image 1 shows lactophenol cotton blue mounts of the three isolates (panels a, b and c, one per cat), all photographed at the same magnification.
+
+Which panels show an isolate whose natural reservoir is soil (geophilic) rather than an animal host?
+
+Answer with the panel letters as an unordered list, or "none" (for example, a, c).
