@@ -19,3 +19,9 @@ Model behaviour
 
 Source date
 - Publication year must be 2025 or earlier (no 2026 papers). Prefer 2025 for low caption recall.
+
+## TEMPLATING WARNING (platform, 2026-12-04) — offboarding risk
+"This task and many of your tasks are highly templated. You are not allowed to reuse templates for tasks."
+- The parasite-egg + intermediate-host-count pattern (jaguar, wildcat, and all candidates in this folder) is RETIRED.
+  Do not build another task on faecal helminth eggs or life-cycle host counting.
+- Each new task must differ in image type, assay, biological question and answer logic from every earlier task.
