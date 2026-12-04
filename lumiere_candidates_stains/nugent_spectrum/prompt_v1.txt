@@ -1,0 +1,5 @@
+Image 1 shows four Gram-stained vaginal discharge smears (panels A to D), each from a different woman and each photographed under oil immersion (×1000) in a field representative of the whole slide.
+
+Using the Nugent scoring system, which panels would be classified in the intermediate category (total score 4 to 6)?
+
+Answer with the panel letters as an unordered list (for example, A, D).
