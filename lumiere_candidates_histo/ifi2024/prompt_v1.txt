@@ -1,0 +1,5 @@
+Image 1 shows biopsies from two patients with chronic head and neck infections: panels A–C are from patient 1 (necrotic mandible) and panels D–F from patient 2 (sinonasal mucosa). Panels A, B, D and E are stained with haematoxylin and eosin, and panels C and F with Grocott methenamine silver; arrows and arrowheads mark the features of interest.
+
+Which panels show fungal elements belonging to the order Mucorales?
+
+Answer with the panel letters as an unordered list, or "none" if no panel qualifies (for example, B, E).
