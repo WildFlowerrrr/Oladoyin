@@ -25,3 +25,5 @@ Source date
 - The parasite-egg + intermediate-host-count pattern (jaguar, wildcat, and all candidates in this folder) is RETIRED.
   Do not build another task on faecal helminth eggs or life-cycle host counting.
 - Each new task must differ in image type, assay, biological question and answer logic from every earlier task.
+
+## Image download route (works): PMC OA S3 mirror, direct key (no listing): https://pmc-oa-opendata.s3.amazonaws.com/<PMCID>.1/<graphic href from fullTextXML>  (try .2 if .1 404s). Unblocks Elsevier/ASM/PMC-captcha figures.
