@@ -40,13 +40,13 @@ Ordered list (one genus per panel, A to F)
 
 ## Image description
 
-The image is a composite of six rectangular colour photomicrographs arranged in three rows of two, labelled (A) to (F) in black text on a white box at each top-left corner. Each panel has a white scale bar labelled "50um" at the lower left. Red arrows are present in panels B to F.
+The image is a composite of six rectangular colour photomicrographs arranged in three rows of two, labelled (A) to (F) in black text on a white box at each top-left corner. Each panel has a thin white bar with black outline labelled "50um" near the lower left. Red arrows are present in panels B to F.
 
-Panels A to D have a pale blue-green counterstain with black-staining round bodies. In panel A, very many round to oval black bodies of somewhat variable size, several with a pink-magenta centre or rim, lie in a loose, lace-like network of thin blue-green strands with many empty, bubble-like spaces; no elongated forms are obvious. Panel B shows fewer, larger and markedly unequal black bodies scattered in blue-green tissue; several are indented, cup- or crescent-shaped, and a red arrow points to one crescent-shaped body.
+Panels A to D have a white and pale blue-green background with black round bodies. In panel A, very many round to oval black bodies of somewhat unequal size, several with a pink-magenta centre or rim, lie in a loose, lace-like network of thin blue-green strands surrounding many empty, round, bubble-like white spaces; no elongated black shapes are obvious. Panel B shows fewer, larger and markedly unequal black bodies scattered over a denser blue-green background; several are indented, cup- or crescent-shaped, and a red arrow points to one crescent-shaped body.
 
-Panels C and D show the same lace-like blue-green background densely filled with round black bodies of variable size, many with a paler centre; among them are scattered short, elongated, slender black tubular forms, several of which are marked by red arrows (five in C, three in D).
+Panels C and D show the same lace-like blue-green network densely filled with round black bodies of unequal size, many with a paler centre; among them are scattered short, slender, elongated black shapes, several of which are marked by red arrows (five in C, three in D).
 
-Panels E and F are pink-purple haematoxylin–eosin–saffron preparations. Panel E shows sheets of cells with abundant pale cytoplasm containing many tiny round purple dots with clear surrounding halos, among large empty fat-like spaces; four red arrows point to clusters of these dots. Panel F shows glandular mucosa with round glands and, in the tissue between them, cells crowded with tiny purple dots with clear halos; three red arrows point to these cells.
+Panels E and F are pink and purple. Panel E shows a sheet of large pale-pink rounded areas packed with many tiny round purple dots, each surrounded by a thin clear ring, interspersed with large empty round white spaces; four red arrows point to clusters of these dots. Panel F shows several large round and oval structures outlined by a row of purple-staining elements with pale centres, and, in the darker purple areas between them, pale-pink rounded areas crowded with tiny purple dots with clear rings; three red arrows point to these dot-filled areas.
 
 ---
 
