@@ -29,3 +29,5 @@ Source date
 ## Image download route (works): PMC OA S3 mirror, direct key (no listing): https://pmc-oa-opendata.s3.amazonaws.com/<PMCID>.1/<graphic href from fullTextXML>  (try .2 if .1 404s). Unblocks Elsevier/ASM/PMC-captcha figures.
 
 ## Pattern (Dec 2026 sweep): Opus/Sonnet solve textbook morphology-ID questions (Cyclospora/Cystoisospora, Nugent categories, dermatophyte ID) 3/3. Need count-driven or fine-detail tasks.
+
+## Blind tests: copy image to a neutral path (e.g. /tmp/claude-0/s3/blind/img_<random>.png). Folder names leaked answers (Sonnet cited 'talaro2023').
