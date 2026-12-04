@@ -11,3 +11,6 @@
 ## v1 blind runs (Opus x3)
 A: Syncephalastrum -> amphotericin B (correct); B: Aspergillus -> voriconazole (fail); C: Syncephalastrum -> amphotericin B (correct).
 Solvers cited the "necrotic soft-tissue lesion" setting as support for Mucorales. v2 removes the clinical setting ("a single clinical specimen").
+
+## v2 blind runs: B and C Opus -> Syncephalastrum -> amphotericin B (correct). RETIRED.
+The image is too explicit: ribbon-like aseptate hyphae and short merospore rods are obvious, and the authors' numbered arrows point at them.
