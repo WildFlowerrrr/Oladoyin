@@ -1,5 +1,7 @@
 # Lumière Task — Histopathology: Ectopic schistosome egg in skin
 
+> **STATUS: DO NOT SUBMIT.** The spine position is ambiguous in this obliquely cut section, so the task is at high risk of return. The wording cannot fix this; it needs a different image.
+
 **Domain:** Life Science → Histopathology
 **Source:** Chandna A, Morar N, Francis N, Walker SL. *Schistosoma mansoni* Presenting as a Zosteriform Papular Eruption. *Am J Trop Med Hyg* 2025;112(6):1177–1178. doi:10.4269/ajtmh.24-0743. PMCID: PMC12139555. Licence: CC BY.
 **Image:** Figure 2, used whole and unedited as the publisher's file (666 × 744 px), saved here as `Image1_Fig2_AJTMH2025.jpg`.
