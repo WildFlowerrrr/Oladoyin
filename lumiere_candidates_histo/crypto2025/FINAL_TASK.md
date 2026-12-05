@@ -22,17 +22,17 @@
 
 Image 1 shows tissue sections from patients with deep fungal infections. Panels A–D are Grocott methenamine silver stains and panels E–F are haematoxylin–eosin–saffron stains; scale bars are 50 µm, and red arrows mark features of interest.
 
-In which panels is the infecting fungus thermally dimorphic? Answer with the panel letters (for example, B, D).
+Consider the fungus that appears in the fewest panels. When it is cultured at 25 °C, what is the diagnostic spore type it produces? Answer with the spore type (for example, arthroconidia).
 
 ---
 
 ## Ground truth final answer (GTFA)
 
-E, F
+Tuberculate macroconidia
 
 ## Answer format
 
-Unordered list (panel letters)
+Spore type, in words (for example, arthroconidia)
 
 ---
 
@@ -50,20 +50,22 @@ Panels E and F are pink and purple. Panel E shows a sheet of large pale-pink rou
 
 ## Golden solution
 
-Step 1. Calibrate size from the scale bars.
-Each 50 µm bar spans roughly a quarter of a panel's width. In panels A–D the round silver-positive yeasts measure about $4$–$10\ \mu\text{m}$, with marked size variation (in B up to about $15\ \mu\text{m}$). In panels E–F the intracellular bodies are about $2$–$4\ \mu\text{m}$ and uniform.
+**Step 1. Calibrate size from the scale bars.**
+Each 50 µm bar spans roughly a quarter of a panel's width. In panels A–D the round silver-positive yeasts measure about $4$–$10\ \mu\text{m}$ and vary clearly in size; in B some reach about $15\ \mu\text{m}$. In panels E–F the intracellular bodies are about $2$–$4\ \mu\text{m}$ and uniform.
+$$\text{A–D: } 4\text{–}15\ \mu\text{m, variable}\qquad \text{E–F: } 2\text{–}4\ \mu\text{m, uniform}$$
 
-Step 2. Identify the organism in each panel.
-- A and B: round, extracellular yeasts of clearly variable size ($4$–$15\ \mu\text{m}$) in a "soap-bubble" lattice of empty spaces (capsule footprint), with indented, crescent-shaped ("dented") cells in B. These are Cryptococcus. Histoplasma yeasts are $2$–$4\ \mu\text{m}$, uniform and mainly intracellular.
-- C and D: the same population of variably sized, encapsulated round yeasts, with a minority of short pseudohyphae (arrows). Pseudohyphae embedded in this population are an atypical form of Cryptococcus. Talaromyces would show small, uniform, intracellular yeasts dividing by a single transverse septum, and Candida would show uniform $3$–$5\ \mu\text{m}$ yeasts with abundant pseudohyphae and true hyphae.
-- E and F: tiny ($2$–$4\ \mu\text{m}$), uniform, intracellular yeasts with a clear halo, packed in macrophages. These are Histoplasma capsulatum.
+**Step 2. Identify the organism in each panel and count the panels.**
+- **A and B:** round, extracellular yeasts of clearly variable size. They sit in a "soap-bubble" lattice of empty spaces, which is the footprint of the capsule. B also has indented, crescent-shaped ("dented") cells. These are *Cryptococcus*. *Blastomyces* would show thick, double-contoured walls and single broad-based buds, and none are seen.
+- **C and D:** the same population of variably sized, encapsulated round yeasts in the same lattice. A minority of short pseudohyphae (the arrows) sit within it. These are an atypical form of *Cryptococcus*, not a separate fungus.
+- **E and F:** tiny ($2$–$4\ \mu\text{m}$), uniform, intracellular yeasts, each with a clear halo, packed inside macrophages. These are *Histoplasma capsulatum*.
 
-Step 3. Apply thermal dimorphism.
-A thermally dimorphic fungus grows as a mould at environmental temperature ($25$–$30\,^{\circ}\text{C}$) and as a yeast in tissue at $37\,^{\circ}\text{C}$. Histoplasma capsulatum is thermally dimorphic. Cryptococcus is a basidiomycete yeast at both $25\,^{\circ}\text{C}$ and $37\,^{\circ}\text{C}$, so it is not thermally dimorphic.
+$$\textit{Cryptococcus}: 4\ \text{panels (A–D)}\qquad \textit{Histoplasma}: 2\ \text{panels (E–F)}$$
+So the fungus in the fewest panels is *Histoplasma capsulatum*.
 
-$$\text{A–D} = \textit{Cryptococcus}\ (\text{not dimorphic}),\qquad \text{E–F} = \textit{Histoplasma}\ (\text{dimorphic})$$
+**Step 3. Apply its biology at 25 °C.**
+*H. capsulatum* is thermally dimorphic. At $37\,^{\circ}\text{C}$ (in tissue) it grows as a yeast. At $25\,^{\circ}\text{C}$ it grows as a mould with hyaline septate hyphae carrying two spore types: small microconidia ($2$–$5\ \mu\text{m}$) and large ($8$–$15\ \mu\text{m}$) thick-walled macroconidia covered in finger-like projections. The large spiny ones are the tuberculate macroconidia, and they are the diagnostic spore of this species.
 
-Final answer: E, F
+**Final answer:** Tuberculate macroconidia
 
 ---
 
@@ -76,28 +78,33 @@ Final answer: E, F
 
 ---
 
-## Distractors
-
-1. A, C, D, E, F (A read as Histoplasma, C–D as Talaromyces)
-2. A, C, E, F (A as Histoplasma, C as Talaromyces, D as Candida)
-3. A, B, C, D, E, F (B read as Blastomyces, everything dimorphic)
-4. C, D, E, F (C–D pseudohyphae read as Talaromyces fission forms)
-5. A, E, F (A read as Histoplasma, C–D as Candida)
+3. Kauffman CA. Histoplasmosis: a clinical and laboratory update. *Clin Microbiol Rev.* 2007;20(1):115–132. https://doi.org/10.1128/CMR.00027-06
+   *Sections used:* Mycology (mould phase at 25 °C with microconidia and tuberculate macroconidia; yeast phase at 37 °C).
 
 ---
 
-## Blind-test record, prompt v2 (thermal dimorphism; image only, neutral filename, no web)
+## Distractors
+
+1. **Pyriform ("lollipop") conidia.** Results from reading panel B as *Blastomyces*, then taking it as the fungus in the fewest panels. All four blind runs gave this answer.
+2. **Penicilli with a diffusible red pigment.** Results from reading C–D (or A, C–F) as *Talaromyces marneffei*, then treating panels E–F as the minority group.
+3. **Arthroconidia (barrel-shaped, alternating).** Results from misreading the large yeasts as *Coccidioides* spherules.
+4. **Pseudohyphae and blastoconidia, with chlamydospores.** Results from reading C–D as *Candida*, which is then the minority organism.
+5. **Sympodial conidia in rosettes.** Results from reading the elongated cells in C–D as *Sporothrix* (cigar-shaped yeasts).
+
+---
+
+## Blind-test record, prompt v3 (image only, neutral filename, no web)
 
 | Run | Model | Answer | Result |
 |---|---|---|---|
-| 1 | Opus | A, C, D, E, F | fail |
-| 2 | Opus | A, C, E, F | fail |
-| 3 | Opus | A, C, D, E, F | fail |
-| 4 | Sonnet | A, C, D, E, F | fail |
+| 1 | Opus | pyriform "lollipop" conidia (*Blastomyces*, panel B) | fail |
+| 2 | Opus | pyriform "lollipop" conidia (*Blastomyces*, panel B) | fail |
+| 3 | Opus | pyriform microconidia (*Blastomyces*, panel B) | fail |
+| 4 | Sonnet | aleuriconidia/microconidia (*Blastomyces*, panel B) | fail |
 
-4/4 fail. Typical errors: panel A yeasts judged "uniform 2–4 µm" (Histoplasma) despite the 50 µm bar showing larger, variable yeasts; the pseudohyphae in C–D read as Talaromyces fission forms instead of being bound to the surrounding Cryptococcus population.
+4/4 fail. Every run judged the A, C and D yeasts to be "2–4 µm", although the 50 µm bars show they are larger and variable. Every run then grouped A, C, D, E and F as one small-yeast infection (*Histoplasma*/*Talaromyces*) and took panel B alone as *Blastomyces*.
 
-v1 (one genus per panel) was returned by the reviewer: identification alone is a single reasoning step, and six per-panel answers are stacked questions. v2 asks one question with one criterion; identification is step 1, the biology of thermal dimorphism is step 2, and selecting the panels is step 3.
+**Revision history:** v1 asked for one genus per panel and was returned (identification only; six stacked questions). v2 asked for panel letters and was flagged MULTIPLE_CHOICE_EXPLICIT. v3 asks a single question with an open answer (a spore type). Identification is step 1, counting which fungus is in the minority is step 2, and the fungus's mould-phase biology is step 3. Every panel is needed to decide which fungus is in the fewest panels.
 
 ---
 
@@ -105,8 +112,8 @@ v1 (one genus per panel) was returned by the reviewer: identification alone is a
 
 **Error type:** Data extraction error
 
-**Justification:** The response reads the panel A silver-stained yeasts as small, uniform 2–4 µm cells and calls them Histoplasma, but against the 50 µm scale bar they are about 4–10 µm, clearly variable in size and set in a capsular soap-bubble lattice, as in Cryptococcus. It reads the arrowed elongated forms in panels C and D as Talaromyces fission cells without registering that they sit among the same variably sized, encapsulated round yeasts. Because Histoplasma and Talaromyces are thermally dimorphic and Cryptococcus is not, these misreadings of size and morphology add panels A, C and D to the answer. The dimorphism facts the response applies are correct; the error comes from misreading the image, not from arithmetic or text recognition.
+**Justification:** The response measures the silver-stained yeasts in panels A, C and D as small, uniform 2–4 µm cells. Against the 50 µm scale bar they are about 4–10 µm, clearly variable in size and set in a capsular soap-bubble lattice, as in *Cryptococcus*. It then groups A, C, D, E and F as a single small-yeast infection and reads the dented cryptococci in panel B as broad-based budding *Blastomyces*. That makes *Blastomyces* the minority fungus instead of *Histoplasma* (E–F), and the response gives *Blastomyces* conidia. The mycology the response applies (*Blastomyces* conidia) is correct for the organism it chose. The error comes from misreading size and morphology in the image, not from arithmetic or text recognition.
 
 ## Known risks
-- Image is the PMC-deposited file (738 × 916 px); the OUP site was not reachable to check for a larger original.
-- Pseudohyphae in Cryptococcus (C–D) and the "protozoa-like" Histoplasma pattern (E–F) are atypical by design; the answer rests on the accompanying yeast population and size (scale bar), backed by the paper's culture/PCR-confirmed diagnoses.
+- The image is the PMC-deposited file (738 × 916 px).
+- The *Cryptococcus* forms in B–D are atypical by design (dented cells, pseudohyphae). The identification rests on size against the scale bar and the capsular lattice, and is backed by the paper's culture- and PCR-confirmed diagnoses and its figure legend.
