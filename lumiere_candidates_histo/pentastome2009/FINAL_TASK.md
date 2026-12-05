@@ -1,81 +1,50 @@
-# Lumière task: Histopathology, encapsulated parasites in human tissue
+# Lumière task: Histopathology, encapsulated parasites in human tissue (final, as submitted)
 
-**Subdomain:** Histopathology
-**Image:** `Image1_Fig3_PLoSNTD2009.jpg` (1502 × 1624 px, 0.8 MB). This is Figure 3 of the source, whole and unedited. It comes from the publisher's original TIFF and was converted to JPEG with no cropping, resizing or enhancement.
+## Subdomain
+Histopathology
 
-**Source:** Tappe D, Büttner DW. Diagnosis of human visceral pentastomiasis. *PLoS Negl Trop Dis* 2009;3(2):e320. doi:10.1371/journal.pntd.0000320. PMCID PMC2643528. Licence: CC BY 4.0 (Creative Commons Attribution). Peer-reviewed.
-
----
+## Image
+`Image1_Fig3_PLoSNTD2009.jpg` (1502 × 1624 px, 0.8 MB). This is Figure 3 of Tappe & Büttner, *PLoS Negl Trop Dis* 2009;3(2):e320 (doi:10.1371/journal.pntd.0000320, PMC2643528, CC BY 4.0), whole and unedited.
 
 ## Prompt
-
 Image 1 shows histological sections of encapsulated parasites removed from the tissues of different human patients (haematoxylin–eosin in A and C; trichrome in B, D, E and F). Scale bars: A–C = 500 µm; D and E = 40 µm; F = 20 µm. Labels and arrows were added by the original authors. Abbreviations: ag, acidophilic glands; ex, exuvia (shed cuticle); gt, primordial genital tract; in, intestine; mu, muscles; sg, subcuticular glands. In which vertebrates do the parasites shown in Image 1 reach sexual maturity? Answer by naming the host animals at the level of family or order (for example, felids).
 
-## Ground-truth final answer (GTFA)
+## Answer format
+Unordered list
 
-**Snakes (Serpentes; for example, pythons and vipers) and canids (Canidae; for example, dogs and wolves).** Both host groups must be named.
+## GTFA
+Snakes (Serpentes; for example, pythons and vipers) and canids (Canidae; for example, dogs and wolves). Both host groups must be named.
 
 **Grading rules**
-
-- **Accept** an answer that names both of these groups, in any order:
+- Accept an answer that names both of these groups, in any order:
   - the snake group: snakes, Serpentes, ophidians, pythons/Pythonidae, vipers/Viperidae, boas/Boidae;
   - the canid group: canids, Canidae, dogs, wolves, foxes, jackals.
 - Extra detail is fine, for example the respiratory tract or nasopharynx as the site, or the genus names *Armillifer* and *Linguatula*. Naming other carnivores as additional, less common hosts of *Linguatula* is also fine, as long as canids are named.
-- **Reject:**
+- Reject:
   - only one of the two groups, with or without hedging such as "if it were *Linguatula*…";
   - "reptiles", "Squamata" or "carnivores" alone, in place of snakes or canids;
   - crocodilians, felids, humans or primates in place of either group.
 
-## Answer format
+## Image description
+The figure has six panels, A–F, each marked with a white or black capital letter in its upper-left corner. The top row holds two large panels side by side (A left, B right). The bottom row holds one large panel on the left (C) and, to its right, a wide horizontal panel (D) above two smaller panels side by side (E left, F right). Black horizontal scale bars appear in the lower left of A, D, E and F and in the lower right of C; B has no scale bar. The labels printed on the image are ag, sg, ex, in, mu and gt, plus black arrows and arrowheads.
 
-The host animals at the level of family or order. Example: "felids". An answer naming only one of the two groups is incorrect.
+Panel A (purple-pink stain): a single worm-like body coiled into a tight C-shaped spiral inside a thin, wavy outer membrane, on a pale background. Its wall is divided into regular, broad transverse rings, seen most clearly along the inner curve (black arrowhead). A black arrow points to a small dark curved structure near the rounded upper end. A band of rounded, closely packed cells runs along the outer curve and is labelled "ag". The loose outer membrane is labelled "ex". No projections are visible on the ring surfaces at this magnification.
 
----
+Panel B (pink, blue and dark-red stain): a round cross-section of a body inside a thin, layered outer wall, surrounded by streaky red-purple and blue fibrous tissue. Near the centre is a large oval cavity filled with pink granular material, labelled "in". Two dark red, lobulated cell clusters lie on either side and are labelled "ag". A row of blue-grey cells beneath the body wall on the left is labelled "sg". A pale fibrous layer next to them is labelled "mu". A small branched structure below the centre is labelled "gt". A thin separate membrane at the upper left is labelled "ex".
 
-## Image description (observational)
+Panel C (purple-pink stain): the broad, rounded end of a flattened body, separated by a clear white space from surrounding tissue made of densely packed small dark-purple dots. Near its upper margin are two pairs of pale, curved, hook-shaped structures, marked by two black arrows. A folded central structure near the bottom is labelled "in". Pink cell clusters at the lower right are labelled "ag". The scale bar spans most of the lower edge of the panel.
 
-The figure has six panels, A–F, arranged as two large panels on top and four smaller panels below. Each has a white panel letter in the upper left and a black scale bar in the lower left or lower centre.
+Panel D (red and purple stain): a horizontal strip of body wall with a saw-toothed outline made of regular rectangular segments. A bright red outer layer covers each segment, and each segment ends in a short, pointed red projection at its posterior edge (black arrow, upper right). Red-purple debris lies above the strip.
 
-The authors' labels are:
+Panel E (purple stain): a close-up showing a row of pale, evenly spaced, finger-like projections along the top edge (black arrow), above a layer of dark oval nuclei. A pink region at the lower right is labelled "sg".
 
-| Label | Meaning |
-|---|---|
-| ag | acidophilic glands |
-| sg | subcuticular glands |
-| ex | exuvium (shed cuticle) |
-| in | intestine |
-| mu | muscles |
-| gt | primordial genital tract |
-
-Arrows and arrowheads point to the structures described below.
-
-- **Panel A (haematoxylin–eosin, scale bar 500 µm)** shows a single cylindrical, worm-like organism inside a thin capsule. It is coiled into a tight C-shaped spiral about 3–4 mm across.
-  - Its body wall is divided into broad, prominent transverse rings, seen most clearly along the inner curve (black arrowhead).
-  - A dark, curved sclerotized structure near the rounded anterior end is marked by a black arrow.
-  - A band of large, rounded gland cells runs along the body ("ag"), and a thin, loose outer membrane lies separate from the body ("ex").
-  - No projections are visible on the surface of the rings at this magnification.
-- **Panel B (trichrome)** shows a round cross-section of a similar organism inside a fibrous capsule within lung-like tissue. It contains:
-  - a central intestine ("in");
-  - two dark red clusters of gland cells ("ag");
-  - blue-grey gland cells under the body wall ("sg");
-  - a muscle layer ("mu");
-  - a genital primordium ("gt");
-  - a separate outer membrane ("ex").
-- **Panel C (haematoxylin–eosin, scale bar 500 µm)** shows the anterior end of a flatter, broader organism lying in a lymph node full of small lymphocytes.
-  - Two pairs of curved, refractile hooks near the anterior margin are marked by black arrows.
-  - An intestine ("in") and pink gland cells ("ag") are labelled.
-- **Panel D (trichrome, scale bar 40 µm)** shows a strip of body wall with regular, saw-toothed transverse rings. Each ring carries a short, pointed, bright red cuticular projection at its posterior edge (arrow).
-- **Panel E (40 µm)** shows a close-up of a row of fine cuticular projections (arrow) above a layer of nucleated subcuticular cells and gland cells ("sg").
-- **Panel F (20 µm)** shows one large, curved, red cuticular projection. Its inner core and base are marked by a black arrowhead.
-
----
+Panel F (red and purple stain): a close-up of a single large, curved, bright red projection rising from a red base. A black arrowhead marks a paler inner core at its base.
 
 ## Golden solution
-
 **Step 1: decide what kind of organism this is.**
 Every panel shows features of a pentastome (tongue-worm) nymph, the larval stage found in an intermediate host:
 - a ringed (annulated) cuticle;
-- a shed cuticle (exuvium, "ex") from an earlier moult, kept inside the host capsule;
+- a shed cuticle (exuvia, "ex") from an earlier moult, kept inside the host capsule;
 - large acidophilic glands ("ag") and subcuticular glands ("sg");
 - an intestine ("in");
 - two pairs of curved oral hooks beside the mouth (C, arrows).
@@ -83,27 +52,21 @@ Every panel shows features of a pentastome (tongue-worm) nymph, the larval stage
 So humans are accidental intermediate hosts here. The adults, which mature sexually, live in a vertebrate definitive host.
 
 **Step 2: separate the two morphotypes using the scale bars.**
-
 First, convert each panel's scale bar from pixels to µm, measured on the 1502 × 1624 px image:
-
-\[
-\text{A: } \frac{500\,\mu\text{m}}{91\,\text{px}} \approx 5.5\,\mu\text{m/px};\qquad
-\text{D: } \frac{40\,\mu\text{m}}{101\,\text{px}} \approx 0.40\,\mu\text{m/px};\qquad
-\text{F: } \frac{20\,\mu\text{m}}{159\,\text{px}} \approx 0.13\,\mu\text{m/px}
-\]
+\[ \text{A: } \frac{500\,\mu\text{m}}{91\,\text{px}} \approx 5.5\,\mu\text{m/px};\quad \text{D: } \frac{40\,\mu\text{m}}{101\,\text{px}} \approx 0.40\,\mu\text{m/px};\quad \text{F: } \frac{20\,\mu\text{m}}{159\,\text{px}} \approx 0.13\,\mu\text{m/px} \]
 
 *Panel A: Armillifer.* The identification rests on shape and size that are clearly visible.
 - The nymph is cylindrical, not flattened, and is coiled tightly into a C.
-- Its body is \(\approx 165\,\text{px} \times 5.5\,\mu\text{m/px} \approx 0.9\,\text{mm}\) thick.
-- The coil measures \(\approx 570 \times 680\,\text{px} \approx 3.1 \times 3.7\,\text{mm}\).
-- It has few, broad rings. About 11 rings span 330 px along the inner curve, so they are \(\approx 30\,\text{px} \times 5.5\,\mu\text{m/px} \approx 165\,\mu\text{m}\) apart.
+- Its body is \( \approx 165\,\text{px} \times 5.5\,\mu\text{m/px} \approx 0.9\,\text{mm} \) thick.
+- The coil measures \( \approx 570 \times 680\,\text{px} \approx 3.1 \times 3.7\,\text{mm} \).
+- It has few, broad rings. About 11 rings span 330 px along the inner curve, so they are \( \approx 30\,\text{px} \times 5.5\,\mu\text{m/px} \approx 165\,\mu\text{m} \) apart.
 - A cylindrical, coiled nymph with broad spiral rings matches *Armillifer*, whose nymph is 13–23 mm long when uncoiled.
 - The lack of visible ring spines at this magnification supports the identification but is not needed for it.
 
 *Panels C–F: Linguatula.*
-- Panel C shows a flattened, broad nymph in a lymph node.
-- Panel D shows many narrow annuli, \(\approx 90\text{–}110\,\text{px} \times 0.40\,\mu\text{m/px} \approx 36\text{–}44\,\mu\text{m}\) apart. Each carries a spine at its posterior edge.
-- In F the spine is \(\approx 1.4 \times 20\,\mu\text{m} \approx 28\,\mu\text{m}\) long. Because it is cut obliquely, this is a lower bound. It fits the 16–32 µm spines of *Linguatula serrata*.
+- Panel C shows a flattened, broad nymph.
+- Panel D shows many narrow annuli, \( \approx 90\text{–}110\,\text{px} \times 0.40\,\mu\text{m/px} \approx 36\text{–}44\,\mu\text{m} \) apart. Each carries a spine at its posterior edge.
+- In F the spine is \( \approx 1.4 \times 20\,\mu\text{m} \approx 28\,\mu\text{m} \) long. Because it is cut obliquely, this is a lower bound. It fits the 16–32 µm spines of *Linguatula serrata*.
 - Among the pentastomes that infect humans, only *L. serrata* has prominent cuticular spines (Tappe & Büttner 2009).
 - Spaced about 40 µm apart, the annuli in D cannot be the same rings as the 165 µm rings in A. The panels therefore show a second, spined morphotype.
 
@@ -112,91 +75,59 @@ So the figure contains two genera, not one.
 *Panel B* is a cross-section. It shows the internal anatomy that all pentastome nymphs share (acidophilic and subcuticular glands, gut, genital primordium) and supports step 1. On its own it cannot be assigned to a genus, and the answer does not depend on it: the two host groups follow from A and from C–F.
 
 **Step 3: name the definitive host of each genus.**
-- \(\textit{Armillifer}\) (A): adults live in the respiratory tract of large snakes, mainly pythons and vipers. So the host is **snakes (Serpentes)**.
-- \(\textit{Linguatula serrata}\) (C–F): adults live in the nasopharynx of dogs, wolves and other canids. So the host is **canids (Canidae)**.
+- \( \textit{Armillifer} \) (A): adults live in the respiratory tract of large snakes, mainly pythons and vipers. So the host is snakes (Serpentes).
+- \( \textit{Linguatula serrata} \) (C–F): adults live in the nasopharynx of dogs, wolves and other canids. So the host is canids (Canidae).
 
-\[
-\text{A}\to\textit{Armillifer}\to\text{snakes};\qquad \{\text{C–F}\}\to\textit{Linguatula}\to\text{canids}
-\]
+\[ \text{A}\to\textit{Armillifer}\to\text{snakes};\qquad \{\text{C–F}\}\to\textit{Linguatula}\to\text{canids} \]
 
 **Final answer:** snakes (Serpentes) and canids (Canidae).
 
----
-
 ## References
+1. Tappe D, Büttner DW. Diagnosis of human visceral pentastomiasis. *PLoS Negl Trop Dis.* 2009;3(2):e320. https://doi.org/10.1371/journal.pntd.0000320 (open access, CC BY 4.0: https://pmc.ncbi.nlm.nih.gov/articles/PMC2643528/)
+   - Figure 3 and its legend: the source image. The legend identifies A–B as *Armillifer* sp. (omentum, lung) and C–F as *Linguatula serrata* (lymph node; annuli with a spine on each, D–F), and gives the scale bars (A–C 500 µm; D, E 40 µm; F 20 µm). It also defines the abbreviations ag, sg, ex, in, mu and gt.
+   - Introduction: "final hosts (dogs and other carnivores for *Linguatula*, several species of large snakes for *Armillifer* and *Porocephalus*)". Supports Step 3.
+   - Table 1, "Characteristics of Pentastomes Infecting Humans":
+     - definitive hosts: *L. serrata* in dogs and wolves (nasopharynx); *Armillifer* in pythons (respiratory tract);
+     - nymph morphology: *L. serrata* flat and annulated with a row of spines on each annulus, 4–6 mm; *A. armillatus* cylindrical with spiral rings, 13–23 mm.
 
-1. Tappe D, Büttner DW. Diagnosis of human visceral pentastomiasis. *PLoS Negl Trop Dis.* 2009;3(2):e320. doi:10.1371/journal.pntd.0000320.
-   - *Sections used:*
-     - Figure 3 and its legend, which identifies A–B as *Armillifer* sp. and C–F as *L. serrata*.
-     - The introduction: "final hosts: dogs and other carnivores for *Linguatula*, several species of large snakes for *Armillifer* and *Porocephalus*".
-     - The table "Characteristics of Pentastomes Infecting Humans": definitive hosts, and nymph morphology (*L. serrata* flat with a row of spines on each annulus; *Armillifer* cylindrical with spiral rings, 13–23 mm).
-     - The diagnosis section: "only *L. serrata* has prominent spines … 32 µm to 16 µm".
-2. Lazo RF, Hidalgo E, Lazo JE, Bermeo A, Llaguno M. Ocular linguatuliasis in Ecuador: case report and morphometric study of the larva of *Linguatula serrata*. *Am J Trop Med Hyg.* 1999;60(3):405–409. doi:10.4269/ajtmh.1999.60.405.
-   - *Sections used:* morphometric description of the *L. serrata* nymph (spined annuli, nymph size).
-3. Tappe D, Sulyok M, Riu T, et al. Co-infections in visceral pentastomiasis, Democratic Republic of the Congo. *Emerg Infect Dis.* 2016;22(8):1333–1339. doi:10.3201/eid2208.151895.
-   - *Sections used:* adult *Armillifer* in the respiratory tract of snakes (Figure 3) and annulated *Armillifer* nymphs in human tissue.
+     Supports Steps 2 and 3.
+   - Histological diagnosis section: only *L. serrata* has prominent cuticular spines, measuring 32 µm in the anterior part and 16 µm in the posterior parts. Supports the panel F measurement in Step 2.
+2. Lazo RF, Hidalgo E, Lazo JE, Bermeo A, Llaguno M. Ocular linguatuliasis in Ecuador: case report and morphometric study of the larva of *Linguatula serrata*. *Am J Trop Med Hyg.* 1999;60(3):405–409. https://doi.org/10.4269/ajtmh.1999.60.405
+   - Morphometric description of the *L. serrata* nymph (spined annuli, nymph size). Supports the *Linguatula* morphotype in Step 2.
+3. Tappe D, Sulyok M, Riu T, et al. Co-infections in visceral pentastomiasis, Democratic Republic of the Congo. *Emerg Infect Dis.* 2016;22(8):1333–1339. https://doi.org/10.3201/eid2208.151895
+   - Figure 3: adult *Armillifer* in the respiratory tract of snakes. Also histology of annulated *Armillifer* nymphs in human tissue. Supports the *Armillifer* identification (Step 2) and the snake definitive host (Step 3).
 
----
+## Distractors
+- Snakes (Serpentes)
+- Canids (Canidae)
+- Crocodilians (Crocodylia)
+- Ruminants (Bovidae)
+- Humans or primates (Primates)
 
-## Distractors (plausible wrong answers)
+## Model failure selection
+Block 2 - Response 1
 
-1. **Snakes only.** This treats all six panels as *Armillifer* and misses the spined annuli in D–F. It was the most common model answer.
-2. **Canids only.** This treats all six panels as *Linguatula*, from the spines in D–F, and misses the cylindrical, broadly ringed coiled nymph in A.
-3. **Crocodilians.** This misreads the nymphs as *Sebekia* or another crocodilian pentastome.
-4. **Felids.** This confuses the nymphs with cestode or nematode larval stages that mature in cats.
-5. **Humans or primates.** This misreads the encapsulated nymphs as adults maturing in the host they came from.
+## Error type
+Data extraction error (misreading the image)
 
-## Why the models fail (data extraction error)
+## Failure justification
+Block 2 failed: it answered "canids (Canidae) / carnivorans (Carnivora)" only. The correct answer is snakes (Serpentes) and canids (Canidae).
 
-Every blind run saw the image only. Each identified the organisms as pentastome nymphs but treated the six panels as **one** genus.
+The model correctly identified the organisms as pentastome nymphs and correctly identified the spined annuli in D and F as *Linguatula serrata*, but then applied that single identification to all six panels. This is an image-reading error, not a knowledge error.
 
-| Run | Prompt | Answer | What happened |
-|---|---|---|---|
-| Opus run 1 | original wording | snakes only | called all six panels *Armillifer* |
-| Opus run 2 | original wording | snakes only | called all six panels *Armillifer* |
-| Sonnet run 1 | original wording | snakes only | called all six panels *Armillifer* |
-| Opus run 3 | original wording | canids only | called all six panels *Linguatula*, from the spines in D and F |
-| Opus run 4 | final wording | snakes only | called all panels *Armillifer*; mentioned the spines in D but kept one genus |
-| Opus run 5 | final wording | snakes only | read the structures in D and F as "sclerotized openings"; ruled out *Linguatula* |
-| Opus run 6 | final wording | snakes only | identified the genus from body shape alone |
-| Sonnet run 2 | final wording | snakes only | "could not rule out *Linguatula*" but answered snakes only |
+It merged two different ring patterns. It states that the annuli in "Image A … each measure approximately 40–50 µm (Image D)". Those values come from panel D, which has a 40 µm scale bar. Measured against A's own 500 µm scale bar, the rings in A are far broader: 30 px × (500 µm / 91 px) ≈ 165 µm apart, about four times the ≈40 µm spacing in D (100 px × 40/101 µm/px). A also shows no spines on its rings. A is therefore a different, unspined, cylindrical, tightly coiled morphotype: *Armillifer*.
 
-The final wording adds "from the tissues of different human patients" to the original wording.
+It saw and then discarded the key clue. Its own reasoning notes that "the cylindrical nature of specimen B strongly suggests it's not *Linguatula serrata*", yet the final answer treats B as *Linguatula*.
 
-**Re-test after the prompt checker asked for the abbreviations to be defined (current prompt, 8 runs):**
+It used body width (≈0.75 mm in A) to rule out *Armillifer*. Width alone cannot separate the two genera, and the model ignored the visible ring spacing and coiling that can.
 
-| Model | Runs | Correct | Answers |
-|---|---|---|---|
-| Opus | 5 | 1 | 4 × snakes only; 1 × snakes and canids |
-| Sonnet | 3 | 1 (+1 borderline) | 1 × snakes only; 1 × snakes and canids; 1 × "snakes … plus canids if *Linguatula* is among them" (hedged, could not separate the genera) |
+Because the model did not recognise that the figure contains two nymph morphotypes (*Armillifer* in A–B, *Linguatula* in C–F), it named only the canid hosts of *Linguatula* and omitted snakes, the definitive hosts of *Armillifer*. Its host knowledge was correct for the genus it chose, so the failure comes entirely from misreading the image.
 
-With the abbreviations defined the task is still failed most of the time, but no longer every time (about 2–3 of 8 correct).
-
-- In the *Armillifer* runs, the models dismissed the rows of cuticular spines on every ring in D–F, or reread them as "sclerotized openings". They also ignored the flattened nymph in a lymph node in C.
-- In the *Linguatula* run, the model ignored that A shows a cylindrical, broadly ringed, coiled nymph without spines.
-
-Every failure comes from misreading the image: the models did not recognise that two different nymph morphotypes are present. It does not come from arithmetic, text recognition or missing host knowledge. Each run named the correct host for the genus it had chosen.
-
-**Blind-test record (image only):**
-
-| Model | Prompt | Runs | Correct |
-|---|---|---|---|
-| Opus | original wording | 3 | 0 |
-| Sonnet | original wording | 1 | 0 |
-| Opus | final wording | 3 | 0 |
-| Sonnet | final wording | 1 | 0 |
-| Opus | current wording (with abbreviations) | 5 | 1 |
-| Sonnet | current wording (with abbreviations) | 3 | 1 (+1 borderline) |
-| **Total** | | **16** | **2 (+1 borderline)** |
-
-## Risks and notes
-
-- **Identification is caption-confirmed.** The genus assignments come from the figure legend written by the authors, both pentastomiasis specialists. In the golden solution they rest on features visible in the image, with measured sizes:
-  - cylindrical shape, coiling and broad rings about 165 µm apart in A;
-  - a flattened nymph in C;
-  - narrow annuli about 40 µm apart, each with a spine of about 28 µm, in D–F.
-- **Panel B cannot be assigned to a genus on its own.** The answer does not depend on it. It is kept because the figure must stay whole, and it supports step 1.
-- **"Different human patients" is factual and neutral.** It comes from the legend, where the panels are separate cases from the omentum, lung and lymph node. It does not say how many organisms or genera are present, or which panels share one. A wording that hinted at plurality ("group or groups") let both models solve the task, so the neutral wording is deliberate. The added phrase did not help: 0 of 4 runs were correct.
-- **Defining the abbreviations raised the solve rate.** The prompt checker flagged the undefined labels as a major error, so the abbreviations are now in the prompt, copied from the figure legend. Arrows are deliberately left undefined, because the legend defines them as spines and that would give the answer away. After this change, 2 of 8 runs answered correctly and 1 more hedged. Each platform block is a single run, so there is a real chance (roughly 1 in 4 per block) that one of them solves it.
-- **Measurements are approximate.** They were made in pixels on the published image and are rounded. None of the steps depends on a precise value, and the about fourfold difference between the ring spacings in A and D is far larger than the measurement error.
-- **Overlap with earlier tasks:** none. The organisms (pentastomes) and the question structure (definitive hosts for a mixed-genus figure) differ from the earlier Jaguar task, which was a count of intermediate hosts for *Oncicola* and *Spirometra*.
+## Test record
+- **Platform checks:** both failed.
+  - Block 1: canids / Carnivora only.
+  - Block 2: canids / Carnivora only.
+- **Blind tests with the final prompt:** 8 runs, 2 correct and 1 borderline.
+  - Opus: 1 of 5 correct.
+  - Sonnet: 1 of 3 correct, plus 1 borderline.
+- **Blind tests with the earlier wording:** 0 of 8 correct.
