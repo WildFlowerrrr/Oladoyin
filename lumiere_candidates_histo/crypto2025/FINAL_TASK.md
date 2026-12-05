@@ -3,7 +3,7 @@
 ## Platform fields
 
 **Assay type:** Histopathology, fungal special stains (Grocott methenamine silver and haematoxylin–eosin–saffron)
-**Subdomain:** Microbiology
+**Subdomain:** Histopathology
 **Image origin:** Published figure, brightfield photomicrographs of tissue sections
 
 **Title of source:** Cryptococcus neoformans/gattii and Histoplasma capsulatum var. capsulatum infections on tissue sections: Diagnostic pitfalls and relevance of an integrated histomolecular diagnosis
