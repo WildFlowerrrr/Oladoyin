@@ -22,19 +22,17 @@
 
 Image 1 shows tissue sections from patients with deep fungal infections. Panels A–D are Grocott methenamine silver stains and panels E–F are haematoxylin–eosin–saffron stains; scale bars are 50 µm, and red arrows mark features of interest.
 
-Which fungal genus is causing the infection in each panel?
-
-Answer with one genus per panel in the form "(A) genus; (B) genus; (C) genus; (D) genus; (E) genus; (F) genus" (for example, (A) Aspergillus; (B) Fusarium; ...).
+In which panels is the infecting fungus thermally dimorphic? Answer with the panel letters (for example, B, D).
 
 ---
 
 ## Ground truth final answer (GTFA)
 
-(A) Cryptococcus; (B) Cryptococcus; (C) Cryptococcus; (D) Cryptococcus; (E) Histoplasma; (F) Histoplasma
+E, F
 
 ## Answer format
 
-Ordered list (one genus per panel, A to F)
+Unordered list (panel letters)
 
 ---
 
@@ -55,22 +53,17 @@ Panels E and F are pink and purple. Panel E shows a sheet of large pale-pink rou
 Step 1. Calibrate size from the scale bars.
 Each 50 µm bar spans roughly a quarter of a panel's width. In panels A–D the round silver-positive yeasts measure about $4$–$10\ \mu\text{m}$, with marked size variation (in B up to about $15\ \mu\text{m}$). In panels E–F the intracellular bodies are about $2$–$4\ \mu\text{m}$ and uniform.
 
-Step 2. Panels A and B (GMS).
-The yeasts are round, of clearly variable size, extracellular, and lie in a "soap-bubble" lattice of empty spaces, which is the footprint of a mucopolysaccharide capsule. Panel B shows large, unequal yeasts with indented, cup- or crescent-shaped ("dented-looking") cells (arrow). Variable size from about $4$ to $15\ \mu\text{m}$, the capsular soap-bubble background and dented yeasts identify Cryptococcus. Histoplasma yeasts are small ($2$–$4\ \mu\text{m}$), oval, of homogeneous size, mainly intracellular, and do not collapse into crescents.
-(A) Cryptococcus; (B) Cryptococcus.
+Step 2. Identify the organism in each panel.
+- A and B: round, extracellular yeasts of clearly variable size ($4$–$15\ \mu\text{m}$) in a "soap-bubble" lattice of empty spaces (capsule footprint), with indented, crescent-shaped ("dented") cells in B. These are Cryptococcus. Histoplasma yeasts are $2$–$4\ \mu\text{m}$, uniform and mainly intracellular.
+- C and D: the same population of variably sized, encapsulated round yeasts, with a minority of short pseudohyphae (arrows). Pseudohyphae embedded in this population are an atypical form of Cryptococcus. Talaromyces would show small, uniform, intracellular yeasts dividing by a single transverse septum, and Candida would show uniform $3$–$5\ \mu\text{m}$ yeasts with abundant pseudohyphae and true hyphae.
+- E and F: tiny ($2$–$4\ \mu\text{m}$), uniform, intracellular yeasts with a clear halo, packed in macrophages. These are Histoplasma capsulatum.
 
-Step 3. Panels C and D (GMS).
-The background population is the same as in A: round, variably sized, extracellular yeasts with pale centres in a soap-bubble lattice. The arrows mark a minority of short, slender elongated forms (pseudohyphae). Candida would show uniform small yeasts ($3$–$5\ \mu\text{m}$) with abundant pseudohyphae and true hyphae; Talaromyces shows small, uniform, intracellular yeasts dividing by a single transverse septum, not round yeasts of widely variable size. Pseudohyphae embedded in a population of variably sized, encapsulated round yeasts are a recognised atypical form of Cryptococcus.
-(C) Cryptococcus; (D) Cryptococcus.
+Step 3. Apply thermal dimorphism.
+A thermally dimorphic fungus grows as a mould at environmental temperature ($25$–$30\,^{\circ}\text{C}$) and as a yeast in tissue at $37\,^{\circ}\text{C}$. Histoplasma capsulatum is thermally dimorphic. Cryptococcus is a basidiomycete yeast at both $25\,^{\circ}\text{C}$ and $37\,^{\circ}\text{C}$, so it is not thermally dimorphic.
 
-Step 4. Panels E and F (HES).
-Tiny ($2$–$4\ \mu\text{m}$), uniform round bodies, each with a clear halo (pseudo-capsule), are packed inside macrophages in soft tissue (E) and in the lamina propria between colonic glands (F). At this size, intracellular location and uniformity they are Histoplasma capsulatum yeasts ("protozoa-like" pattern). Cryptococcus is excluded by the small, uniform size; Talaromyces would show elongated forms with a central transverse septum, which are absent.
-(E) Histoplasma; (F) Histoplasma.
+$$\text{A–D} = \textit{Cryptococcus}\ (\text{not dimorphic}),\qquad \text{E–F} = \textit{Histoplasma}\ (\text{dimorphic})$$
 
-Step 5. Combine.
-$$\text{A–D} = \textit{Cryptococcus},\qquad \text{E–F} = \textit{Histoplasma}$$
-
-Final answer: (A) Cryptococcus; (B) Cryptococcus; (C) Cryptococcus; (D) Cryptococcus; (E) Histoplasma; (F) Histoplasma
+Final answer: E, F
 
 ---
 
@@ -85,27 +78,26 @@ Final answer: (A) Cryptococcus; (B) Cryptococcus; (C) Cryptococcus; (D) Cryptoco
 
 ## Distractors
 
-1. (A) Histoplasma; (B) Cryptococcus; (C) Candida; (D) Talaromyces; (E) Histoplasma; (F) Talaromyces
-2. (A) Histoplasma; (B) Blastomyces; (C) Talaromyces; (D) Candida; (E) Histoplasma; (F) Talaromyces
-3. (A) Candida; (B) Cryptococcus; (C) Candida; (D) Nocardia; (E) Histoplasma; (F) Histoplasma
-4. (A) Histoplasma; (B) Cryptococcus; (C) Talaromyces; (D) Talaromyces; (E) Histoplasma; (F) Histoplasma
-5. (A) Cryptococcus; (B) Cryptococcus; (C) Candida; (D) Candida; (E) Histoplasma; (F) Histoplasma
+1. A, C, D, E, F (A read as Histoplasma, C–D as Talaromyces)
+2. A, C, E, F (A as Histoplasma, C as Talaromyces, D as Candida)
+3. A, B, C, D, E, F (B read as Blastomyces, everything dimorphic)
+4. C, D, E, F (C–D pseudohyphae read as Talaromyces fission forms)
+5. A, E, F (A read as Histoplasma, C–D as Candida)
 
 ---
 
-## Blind-test record (image only, neutral filename, no web)
+## Blind-test record, prompt v2 (thermal dimorphism; image only, neutral filename, no web)
 
 | Run | Model | Answer | Result |
 |---|---|---|---|
-| Probe | Opus | (A) Candida; (B) Cryptococcus; (C) Candida; (D) Nocardia; (E) Histoplasma; (F) Histoplasma | fail |
-| 1 | Opus | (A) Histoplasma; (B) Cryptococcus; (C) Candida; (D) Talaromyces; (E) Histoplasma; (F) Talaromyces | fail |
-| 2 | Opus | (A) Histoplasma; (B) Blastomyces; (C) Talaromyces; (D) Candida; (E) Histoplasma; (F) Talaromyces | fail |
-| 3 | Opus | (A) Histoplasma; (B) Blastomyces; (C) Talaromyces; (D) Sporothrix; (E) Histoplasma; (F) Talaromyces | fail |
-| 4 | Sonnet | (A) Histoplasma; (B) Cryptococcus; (C) Talaromyces; (D) Talaromyces; (E) Histoplasma; (F) Histoplasma | fail |
+| 1 | Opus | A, C, D, E, F | fail |
+| 2 | Opus | A, C, E, F | fail |
+| 3 | Opus | A, C, D, E, F | fail |
+| 4 | Sonnet | A, C, D, E, F | fail |
 
-5/5 fail. Typical errors: panel A yeasts judged "uniform 2–4 µm" (Histoplasma) despite the 50 µm bar showing larger, variable yeasts; the pseudohyphae in C–D read as Candida/Talaromyces fission forms instead of being bound to the surrounding Cryptococcus population; B called Blastomyces.
+4/4 fail. Typical errors: panel A yeasts judged "uniform 2–4 µm" (Histoplasma) despite the 50 µm bar showing larger, variable yeasts; the pseudohyphae in C–D read as Talaromyces fission forms instead of being bound to the surrounding Cryptococcus population.
 
-(A rejected variant told the model that A–D share one species and E–F another; 2/3 Opus then answered correctly.)
+v1 (one genus per panel) was returned by the reviewer: identification alone is a single reasoning step, and six per-panel answers are stacked questions. v2 asks one question with one criterion; identification is step 1, the biology of thermal dimorphism is step 2, and selecting the panels is step 3.
 
 ---
 
@@ -113,7 +105,7 @@ Final answer: (A) Cryptococcus; (B) Cryptococcus; (C) Cryptococcus; (D) Cryptoco
 
 **Error type:** Data extraction error
 
-**Justification:** The response reads the panel A silver-stained yeasts as small, uniform 2–4 µm cells and calls them Histoplasma, but against the 50 µm scale bar they are about 4–10 µm, clearly variable in size and set in a capsular soap-bubble lattice, as in Cryptococcus. It also treats the arrowed elongated forms in panels C and D as Candida pseudohyphae or Talaromyces fission cells without registering that they sit among the same variably sized, encapsulated round yeasts. These misreadings of size and morphology in the image produce the wrong genera for panels A, C and D. The error does not come from arithmetic or text recognition.
+**Justification:** The response reads the panel A silver-stained yeasts as small, uniform 2–4 µm cells and calls them Histoplasma, but against the 50 µm scale bar they are about 4–10 µm, clearly variable in size and set in a capsular soap-bubble lattice, as in Cryptococcus. It reads the arrowed elongated forms in panels C and D as Talaromyces fission cells without registering that they sit among the same variably sized, encapsulated round yeasts. Because Histoplasma and Talaromyces are thermally dimorphic and Cryptococcus is not, these misreadings of size and morphology add panels A, C and D to the answer. The dimorphism facts the response applies are correct; the error comes from misreading the image, not from arithmetic or text recognition.
 
 ## Known risks
 - Image is the PMC-deposited file (738 × 916 px); the OUP site was not reachable to check for a larger original.
