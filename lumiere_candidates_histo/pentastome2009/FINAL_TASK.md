@@ -9,7 +9,7 @@
 
 ## Prompt
 
-Image 1 shows histological sections of encapsulated parasites removed from the tissues of different human patients (haematoxylin–eosin in A and C; trichrome in B, D, E and F). Scale bars: A–C = 500 µm; D and E = 40 µm; F = 20 µm. Labels and arrows were added by the original authors. In which vertebrates do the parasites shown in Image 1 reach sexual maturity? Answer by naming the host animals at the level of family or order (for example, felids).
+Image 1 shows histological sections of encapsulated parasites removed from the tissues of different human patients (haematoxylin–eosin in A and C; trichrome in B, D, E and F). Scale bars: A–C = 500 µm; D and E = 40 µm; F = 20 µm. Labels and arrows were added by the original authors. Abbreviations: ag, acidophilic glands; ex, exuvia (shed cuticle); gt, primordial genital tract; in, intestine; mu, muscles; sg, subcuticular glands. In which vertebrates do the parasites shown in Image 1 reach sexual maturity? Answer by naming the host animals at the level of family or order (for example, felids).
 
 ## Ground-truth final answer (GTFA)
 
@@ -163,6 +163,15 @@ Every blind run saw the image only. Each identified the organisms as pentastome 
 
 The final wording adds "from the tissues of different human patients" to the original wording.
 
+**Re-test after the prompt checker asked for the abbreviations to be defined (current prompt, 8 runs):**
+
+| Model | Runs | Correct | Answers |
+|---|---|---|---|
+| Opus | 5 | 1 | 4 × snakes only; 1 × snakes and canids |
+| Sonnet | 3 | 1 (+1 borderline) | 1 × snakes only; 1 × snakes and canids; 1 × "snakes … plus canids if *Linguatula* is among them" (hedged, could not separate the genera) |
+
+With the abbreviations defined the task is still failed most of the time, but no longer every time (about 2–3 of 8 correct).
+
 - In the *Armillifer* runs, the models dismissed the rows of cuticular spines on every ring in D–F, or reread them as "sclerotized openings". They also ignored the flattened nymph in a lymph node in C.
 - In the *Linguatula* run, the model ignored that A shows a cylindrical, broadly ringed, coiled nymph without spines.
 
@@ -176,7 +185,9 @@ Every failure comes from misreading the image: the models did not recognise that
 | Sonnet | original wording | 1 | 0 |
 | Opus | final wording | 3 | 0 |
 | Sonnet | final wording | 1 | 0 |
-| **Total** | | **8** | **0** |
+| Opus | current wording (with abbreviations) | 5 | 1 |
+| Sonnet | current wording (with abbreviations) | 3 | 1 (+1 borderline) |
+| **Total** | | **16** | **2 (+1 borderline)** |
 
 ## Risks and notes
 
@@ -186,5 +197,6 @@ Every failure comes from misreading the image: the models did not recognise that
   - narrow annuli about 40 µm apart, each with a spine of about 28 µm, in D–F.
 - **Panel B cannot be assigned to a genus on its own.** The answer does not depend on it. It is kept because the figure must stay whole, and it supports step 1.
 - **"Different human patients" is factual and neutral.** It comes from the legend, where the panels are separate cases from the omentum, lung and lymph node. It does not say how many organisms or genera are present, or which panels share one. A wording that hinted at plurality ("group or groups") let both models solve the task, so the neutral wording is deliberate. The added phrase did not help: 0 of 4 runs were correct.
+- **Defining the abbreviations raised the solve rate.** The prompt checker flagged the undefined labels as a major error, so the abbreviations are now in the prompt, copied from the figure legend. Arrows are deliberately left undefined, because the legend defines them as spines and that would give the answer away. After this change, 2 of 8 runs answered correctly and 1 more hedged. Each platform block is a single run, so there is a real chance (roughly 1 in 4 per block) that one of them solves it.
 - **Measurements are approximate.** They were made in pixels on the published image and are rounded. None of the steps depends on a precise value, and the about fourfold difference between the ring spacings in A and D is far larger than the measurement error.
 - **Overlap with earlier tasks:** none. The organisms (pentastomes) and the question structure (definitive hosts for a mixed-genus figure) differ from the earlier Jaguar task, which was a count of intermediate hosts for *Oncicola* and *Spirometra*.
