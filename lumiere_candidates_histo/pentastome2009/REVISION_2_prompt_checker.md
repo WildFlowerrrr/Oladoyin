@@ -28,7 +28,7 @@ Steps 1 and 2 are unchanged from the previous revision. Step 3 and the final ans
 
 **Step 3: name the order of each genus's definitive hosts.**
 - *Armillifer* (A): adults mature only in the respiratory tract of snakes (pythons, Pythonidae; vipers, Viperidae). All snakes belong to the order **Squamata**.
-- *Linguatula serrata* (C to F): adults mature in the nasal passages of dogs, wolves and foxes, and occasionally of other carnivores. All of these belong to the order **Carnivora**.
+- *Linguatula serrata* (C to F): adults mature in the nasal passages of dogs, wolves and foxes, and occasionally of other carnivores. All of these belong to the order **Carnivora**. Adults have occasionally been reported in the nasal passages of other mammals (for example horses, goats and humans). These are aberrant, dead-end infections; the definitive hosts that sustain the life cycle and in which the parasite regularly reaches sexual maturity are carnivores, so the order is Carnivora.
 
 $$\mathrm{A} \rightarrow \mathit{Armillifer} \rightarrow \mathrm{Squamata} \qquad \mathrm{C\ to\ F} \rightarrow \mathit{Linguatula} \rightarrow \mathrm{Carnivora}$$
 
