@@ -39,25 +39,13 @@ Ordered list, in the order A, B, C. If the platform has no ordered option, use S
   - answers that give fewer than three types.
 
 ## 10. Image description
-**Modality.** A composite of three colour photographs of round Petri dishes of red blood agar, photographed from above against a white background.
-- Panel A is at top centre, panel B at bottom left and panel C at bottom right.
-- There are no arrows, circles, measurements or scale bars.
-- The only text is the panel letters and the handwriting on each plate: "L-1909 15°C" (A), "N58 15°C" (B) and "L-2656 15°C" (C). Plate C also has a small blue mark near its lower edge.
+**Modality.** A composite of three colour photographs of round Petri dishes, each filled with an opaque orange-red medium, photographed from above against a white background. Panel A is at top centre, panel B at bottom left and panel C at bottom right. There are no arrows, circles, measurements or scale bars. The only text is the panel letters and the handwriting on each dish: "L-1909 15°C" (A), "N58 15°C" (B) and "L-2656 15°C" (C). Dish C also has a small blue mark near its lower edge.
 
-**Panel A.**
-- Orange agar, streaked in parallel lines across the upper half and in zig-zags across the lower half.
-- The streaks are dark olive-brown.
-- The agar between the streaks is orange, similar in colour to the agar near the rim.
+**Panel A.** An orange medium crossed by narrow lines, which run parallel across the upper half and in zig-zags across the lower half. The lines are dark olive-brown. The medium between the lines is orange, similar in colour to the medium near the rim.
 
-**Panel B.**
-- Orange agar, streaked in a similar pattern.
-- The streaks are pale yellow and slightly broader and more diffuse than those in A.
-- Each streak has a narrow yellow-green border. The agar between the streaks is orange.
+**Panel B.** An orange medium crossed by lines in a similar pattern. The lines are pale yellow and slightly broader and more diffuse than those in A. Each line has a narrow yellow-green border. The medium between the lines is orange.
 
-**Panel C.**
-- Streaked growth, brownish-orange.
-- Most of the agar around and between the streaks is translucent yellow.
-- This contrasts with patches of opaque red agar: an elongated red patch in the centre of the plate, a rounded red patch at the left edge, and a red band along parts of the rim.
+**Panel C.** Brownish-orange lines in a similar pattern. Most of the medium around and between the lines is translucent yellow. This contrasts with patches of opaque red medium: an elongated red patch in the centre of the dish, a rounded red patch at the left edge, and a red band along parts of the rim.
 
 **Quality.** All photographs are in focus, with even lighting.
 
