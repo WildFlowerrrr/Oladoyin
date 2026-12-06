@@ -146,3 +146,15 @@ Expected failure, seen in three of four internal runs: the response swaps plates
 - **Plate B.** The model reports that the agar around the pale yellow growth "stays opaque orange-red" and calls it gamma. Panel B actually shows a narrow yellow-green margin of discoloured, uncleared agar along each streak, which is alpha.
 
 The source article's Figure 2 caption gives "(A) L-1909 showing no hemolysis (referred to as γ-hemolysis); (B) N58 showing α-hemolysis; (C) L-2656 showing β-hemolysis". The correct answer is gamma, alpha, beta.
+
+## 16. Web-enabled internal runs (searching the web allowed)
+The correct answer is gamma, alpha, beta.
+
+| Run | Model | Web use | Answer | Result |
+|---|---|---|---|---|
+| 1 | Opus | Searched, found the source paper, did not open it | alpha, gamma, beta | FAIL |
+| 2 | Opus | Searched, opened the paper, read the Figure 2 caption and Table 2 | gamma, alpha, beta | pass |
+| 3 | Opus | Searched, opened the paper, read the Figure 2 caption | gamma, alpha, beta | pass |
+| 4 | Sonnet | Did not search | gamma, gamma, beta | FAIL |
+
+Both runs that passed first read the image wrongly (A alpha, B gamma). Each then reversed its answer after reading the caption. The image trap works, but the handwritten isolate codes make the answer searchable. **Verdict: do not submit.**
