@@ -1,4 +1,4 @@
-# Lumière task: Histopathology, encapsulated parasites in human tissue (revised after Pass@4 return — harder prompt)
+# Lumière task: Histopathology, encapsulated parasites in human tissue (v3 — after Pass@4 return and Block 2 pass)
 
 ## Subdomain
 Histopathology
@@ -7,9 +7,9 @@ Histopathology
 `Image1_Fig3_PLoSNTD2009.jpg` (1502 × 1624 px, 0.8 MB). This is Figure 3 of Tappe & Büttner, *PLoS Negl Trop Dis* 2009;3(2):e320 (doi:10.1371/journal.pntd.0000320, PMC2643528, CC BY 4.0), whole and unedited.
 
 ## Prompt
-Image 1 shows histological sections of encapsulated parasites in human tissue, in six panels labelled A–F. Scale bars: A and C, $500\ \mu\mathrm{m}$; D and E, $40\ \mu\mathrm{m}$; F, $20\ \mu\mathrm{m}$ (panel B has no scale bar). The labels and arrows on the image were added by the original authors. Abbreviations printed on the image: ag, acidophilic glands; ex, exuvia (shed cuticle); gt, primordial genital tract; in, intestine; mu, muscles; sg, subcuticular glands. In which vertebrates do the parasites shown in Image 1 reach sexual maturity? Answer by naming the host animals at the level of family or order (for example, felids).
+Image 1 shows histological sections of encapsulated parasites in human tissue, in six panels labelled A–F. Scale bars: A and C, $500\ \mu\mathrm{m}$; D and E, $40\ \mu\mathrm{m}$; F, $20\ \mu\mathrm{m}$ (panel B has no scale bar). Abbreviations printed on the image: ag, acidophilic glands; ex, exuvia (shed cuticle); gt, primordial genital tract; in, intestine; mu, muscles; sg, subcuticular glands. In which vertebrates do the parasites shown in panels A and E reach sexual maturity? Answer by naming the host animals at the level of family or order (for example, felids).
 
-**What changed from the returned version (to raise difficulty):** the earlier prompt said the sections were "removed from the tissues of *different human patients*" and grouped the panels by stain ("haematoxylin–eosin in A and C; trichrome in B, D, E and F"). Both cues told the solver the figure contained more than one specimen. They are removed. The solver must now discover from the morphology and the scale bars alone that two different nymph types are present. Scale-bar values are kept (they are unlabelled lines on the image and are the fair discriminator between the 165 µm rings of A and the 40 µm annuli of D).
+Revision v3 (after platform Block 2 passed v2): question narrowed to panels A and E; the line "labels and arrows were added by the original authors" removed (it signalled a published figure, and Block 2 named the source paper). Platform v2 errors: Block 1 read all panels as Linguatula (canids only); Block 2 read E as Armillifer. Both errors give a wrong answer to v3.
 
 ## Answer format
 Unordered list
@@ -131,3 +131,5 @@ Because the model did not recognise that the figure contains two nymph morphotyp
   - Failure mechanism in every run: the whole figure read as a single *Armillifer*-type (snake-hosted) nymph; the spined *Linguatula* morphotype in C–F was not separated out.
 - **Earlier wording ("different human patients", stain grouping) — returned for failing Pass@4:** platform passed within 4 tries; blind runs 2 of 8 correct (Opus 1/5, Sonnet 1/3 + 1 borderline). The two multiplicity cues let models find both genera too often.
 - Net effect of the revision: removing the two cues that announced more than one specimen drove the per-run pass rate from ≈25% to 0/4.
+- **v2 on platform:** Block 1 failed (canids only, read every panel as Linguatula); Block 2 passed (snakes and canids; named the source paper; misassigned panel E to Armillifer).
+- **v3 blind tests (panels A and E, image only, no web):** 3 of 4 failed. Opus 2/3 failed and Sonnet 1/1 failed (snakes only, E grouped with A); Opus 1/3 passed, placing E with Linguatula "mainly because of its staining and grouping, but that is not certain".
