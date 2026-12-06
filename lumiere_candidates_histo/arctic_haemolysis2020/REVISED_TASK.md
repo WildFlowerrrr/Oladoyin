@@ -23,7 +23,7 @@ Full-resolution file: https://www.frontiersin.org/files/Articles/499212/xml-imag
 The figure is used whole and unmodified (2216 × 1588 px), converted from WebP to JPEG without resizing or cropping. The figure itself carries only the panel letters A–C and the handwriting on each plate. The haemolysis types are given only in the caption, which is not supplied.
 
 ## 7. Prompt
-Image 1 shows three blood agar plates (panels A–C), each streaked with a different environmental bacterial isolate and incubated at 15 °C; the handwriting on each plate gives the isolate code and incubation temperature. What type of haemolysis does each isolate produce? Answer with the Greek-letter haemolysis type (alpha, beta or gamma) for each plate, in the order A, B, C, separated by commas (for example: beta, beta, alpha).
+Image 1 shows three blood agar plates (panels A–C), each streaked with a different environmental bacterial isolate and incubated at 15 °C; the handwriting on each plate gives the isolate code and incubation temperature. What type of haemolysis does each isolate produce? For each plate, give the Greek letter that names its haemolysis type, spelled out in lowercase English; list the plates in the order A, B, C, separated by commas (format example only: delta, delta, epsilon).
 
 ## 8. GTFA
 gamma, alpha, beta
