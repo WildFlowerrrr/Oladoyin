@@ -78,6 +78,8 @@ Carnivora and Squamata
 - A close-up of a single large, curved, bright red projection rising from a red base.
 - A black arrowhead marks a paler inner core at its base.
 
+**Quality and artifacts.** All panels are in focus and evenly lit. E and F are at much higher magnification than A–C, and E is slightly soft. Staining intensity differs between the haematoxylin–eosin panels (A, C) and the trichrome panels (B, D–F). C shows a wide white retraction space between the body and the surrounding material. D has loose red-purple debris above the strip. B has small folds in the outer wall at the upper left.
+
 ## Golden solution
 **Step 1: recognise the type of organism.** Every panel shows the following features, which together define a pentastome (tongue-worm) nymph:
 - a ringed (annulated) cuticle;
@@ -88,9 +90,9 @@ Carnivora and Squamata
 
 **Step 2: determine the role of the human host.** Pentastome nymphs encyst in the tissues of an intermediate host. The patients are therefore accidental intermediate hosts, and the adults, which reach sexual maturity, live in a different vertebrate: the definitive host.
 
-**Step 3: estimate the size of the body in panel A against its 500 µm scale bar.** The nymph is cylindrical, not flattened, and tightly coiled into a C. Its thickness is just under two scale-bar lengths ($2 \times 500\ \mu\mathrm{m} = 1\ \mathrm{mm}$), so about $0.9\ \mathrm{mm}$. The coil is roughly six to seven bar lengths across, about $3$–$3.5\ \mathrm{mm}$.
+**Step 3: estimate the size of the body in panel A against its $500\ \mu\mathrm{m}$ scale bar.** The nymph is cylindrical, not flattened, and tightly coiled into a C. Its thickness is just under two scale-bar lengths ($2 \times 500\ \mu\mathrm{m} = 1\ \mathrm{mm}$), so about $0.9\ \mathrm{mm}$. The coil is roughly six to seven bar lengths across, about $3$–$3.5\ \mathrm{mm}$.
 
-**Step 4: estimate the ring spacing in panel A.** About three rings fit along one 500 µm scale bar on the inner curve of the coil, so the rings are spaced about
+**Step 4: estimate the ring spacing in panel A.** About three rings fit along one $500\ \mu\mathrm{m}$ scale bar on the inner curve of the coil, so the rings are spaced about
 $$\frac{500\ \mu\mathrm{m}}{3} \approx 165\ \mu\mathrm{m}$$
 apart. The rings are smooth, with no visible spines.
 
@@ -98,11 +100,11 @@ apart. The rings are smooth, with no visible spines.
 
 **Step 6: assign panel B.** B is a round cross-section, which is the profile of a cylindrical body. It shows the internal anatomy shared by pentastome nymphs ("gt", "ag", "sg", "in", "mu", "ex"). A round profile matches the cylindrical *Armillifer* morphotype of A, not the flattened morphotype of C.
 
-**Step 7: estimate the annulus spacing in panel D against its 40 µm scale bar.** Each narrow annulus is about as long as the scale bar, so the annuli are about $40\ \mu\mathrm{m}$ apart. Each carries a pointed spine at its posterior edge (arrow); E shows a row of such spines.
+**Step 7: estimate the annulus spacing in panel D against its $40\ \mu\mathrm{m}$ scale bar.** Each narrow annulus is about as long as the scale bar, so the annuli are about $40\ \mu\mathrm{m}$ apart. Each carries a pointed spine at its posterior edge (arrow); E shows a row of such spines.
 
-**Step 8: estimate the spine length in panel F against its 20 µm scale bar.** The spine is about 1.4 bar lengths long:
+**Step 8: estimate the spine length in panel F against its $20\ \mu\mathrm{m}$ scale bar.** The spine is about 1.4 bar lengths long:
 $$1.4 \times 20\ \mu\mathrm{m} \approx 28\ \mu\mathrm{m}$$
-Because the spine is cut obliquely, this is a lower bound. It fits the 16–32 µm cuticular spines that, among pentastomes infecting humans, only *Linguatula serrata* has.
+Because the spine is cut obliquely, this is a lower bound. It fits the $16$–$32\ \mu\mathrm{m}$ cuticular spines that, among pentastomes infecting humans, only *Linguatula serrata* has.
 
 **Step 9: identify panels C–F.** A flattened nymph (C) with narrow, spined annuli (D–F) is *Linguatula serrata*.
 

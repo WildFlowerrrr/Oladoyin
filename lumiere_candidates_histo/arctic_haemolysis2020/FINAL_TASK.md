@@ -45,8 +45,10 @@ gamma, alpha, beta
 
 **Quality.** All photographs are in focus, with even lighting.
 
+**Artifacts.** Dish A has a single small bright speck in the upper centre. Dish B has a faint small ring mark near its upper right edge. Dish C has a few faint small ring marks on the medium. The rims of all three dishes show light reflections.
+
 ## Golden solution
-Step 1: Identify what the image shows. Each panel is a Petri dish of opaque orange-red blood agar, crossed by streaked lines of bacterial growth. The handwriting gives the isolate code and the incubation temperature (15 °C). The question asks for the haemolysis type of each isolate.
+Step 1: Identify what the image shows. Each panel is a Petri dish of opaque orange-red blood agar, crossed by streaked lines of bacterial growth. The handwriting gives the isolate code and the incubation temperature ($15\ ^{\circ}\mathrm{C}$). The question asks for the haemolysis type of each isolate.
 
 Step 2: Define how haemolysis is read on blood agar. It is judged from the agar around and beneath the growth, not from the colour of the colonies themselves.
 
