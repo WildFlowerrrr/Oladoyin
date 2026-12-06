@@ -158,3 +158,17 @@ The correct answer is gamma, alpha, beta.
 | 4 | Sonnet | Did not search | gamma, gamma, beta | FAIL |
 
 Both runs that passed first read the image wrongly (A alpha, B gamma). Each then reversed its answer after reading the caption. The image trap works, but the handwritten isolate codes make the answer searchable. **Verdict: do not submit.**
+
+## 17. Platform results (revised prompt, with no enumerated options)
+Block 1 answered "alpha, gamma, beta" and failed. Block 2 answered "alpha, gamma, beta" and failed. Neither block searched the web. The task is acceptable.
+
+## 18. Model failure justification (final, quoting Block 2)
+**Error type:** Data extraction error. The model attributed the colour of the colonies to the agar and overlooked a narrow discoloured margin.
+
+Block 2 failed. It answered "alpha, gamma, beta", while the correct answer is gamma, alpha, beta. Block 1 gave the same incorrect answer. Both responses classified plate C correctly and swapped plates A and B.
+
+1. **Plate A was misread as alpha.** The response states that the streaks "exhibit a pronounced dark greenish-brown discoloration along the growth lines and a slight dark, hazy halo diffusing into the adjacent agar". In Image 1, panel A, the dark olive-brown colour belongs to the streaked growth itself. The agar immediately beside and between the streaks is the same orange as the agar at the rim, away from the growth. It shows no discoloured margin (contrast panel B) and no translucent clearing (contrast panel C), so plate A is gamma.
+2. **Plate B was misread as gamma.** The response states that the streaks "appear pale cream/yellowish directly on top of the intact orange-red agar, with neither dark methaemoglobin discoloration nor transparent clearing around the growth". Panel B actually shows a narrow yellow-green margin of discoloured but uncleared agar along each streak. Discolouration without clearing is alpha.
+3. **The model saw the correct reading and then abandoned it.** Its reasoning noted that "the dark brown seen in Plate A's streaks is simply the visual appearance of the bacterial growth, not alpha-haemolysis, as the underlying agar shows no methaemoglobin. This suggests Plate A is actually gamma-haemolytic", and that "Plate B exhibits a distinct greenish-yellow discoloration along its streaks, suggesting alpha-haemolysis". It then reverted to calling the dark streaks on A "characteristic greenish-brown discoloration" and B "gamma", which produced the swapped answer.
+
+The source article's Figure 2 caption gives "(A) L-1909 showing no hemolysis (referred to as γ-hemolysis); (B) N58 showing α-hemolysis; (C) L-2656 showing β-hemolysis". Table 2 lists L-1909 as γ, N58 as α+ and L-2656 as β+ on bovine blood at 15 °C. The correct answer is gamma, alpha, beta.
