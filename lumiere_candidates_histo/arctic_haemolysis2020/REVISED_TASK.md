@@ -1,0 +1,148 @@
+# Microbiology task (revised): haemolysis phenotypes of three Arctic environmental isolates on blood agar
+
+## 1. DOI
+https://doi.org/10.3389/fmicb.2020.00570
+
+## 2. Licence
+CC BY 4.0
+
+## 3. Title
+Prevalence of Antimicrobial Resistance and Hemolytic Phenotypes in Culturable Arctic Bacteria
+
+## 4. Where published
+Frontiers in Microbiology, Volume 11, 2020, Article 570 (PMCID PMC7147505)
+
+## 5. Licence statement
+Copyright © 2020 Mogrovejo, Perini, Gostinčar, Sepčić, Turk, Ambrožič-Avguštin, Brill and Gunde-Cimerman. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.
+
+## 6. Image source URL
+Figure 2 of the article: https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.00570/full
+
+Full-resolution file: https://www.frontiersin.org/files/Articles/499212/xml-images/fmicb-11-00570-g002.webp
+
+The figure is used whole and unmodified (2216 × 1588 px), converted from WebP to JPEG without resizing or cropping. The figure itself carries only the panel letters A–C and the handwriting on each plate. The haemolysis types are given only in the caption, which is not supplied.
+
+## 7. Prompt
+Image 1 shows three blood agar plates (panels A–C), each streaked with a different environmental bacterial isolate and incubated at 15 °C; the handwriting on each plate gives the isolate code and incubation temperature. What type of haemolysis does each isolate produce? Answer with the Greek-letter haemolysis type (alpha, beta or gamma) for each plate, in the order A, B, C, separated by commas (for example: beta, beta, alpha).
+
+## 8. GTFA
+gamma, alpha, beta
+
+## 9. Answer format
+Ordered list, in the order A, B, C. If the platform has no ordered option, use Short answer.
+
+**Grading rules**
+- **Accept:** exactly "gamma, alpha, beta", in that order.
+- **Reject:**
+  - any other assignment of the three types, including the swap "alpha, gamma, beta";
+  - a different order of the same three types;
+  - answers that give fewer than three types.
+
+## 10. Image description
+**Modality.** A composite of three colour photographs of round Petri dishes of red blood agar, photographed from above against a white background.
+- Panel A is at top centre, panel B at bottom left and panel C at bottom right.
+- There are no arrows, circles, measurements or scale bars.
+- The only text is the panel letters and the handwriting on each plate: "L-1909 15°C" (A), "N58 15°C" (B) and "L-2656 15°C" (C). Plate C also has a small blue mark near its lower edge.
+
+**Panel A.**
+- Orange agar, streaked in parallel lines across the upper half and in zig-zags across the lower half.
+- The streaks are dark olive-brown.
+- The agar between the streaks is orange, similar in colour to the agar near the rim.
+
+**Panel B.**
+- Orange agar, streaked in a similar pattern.
+- The streaks are pale yellow and slightly broader and more diffuse than those in A.
+- Each streak has a narrow yellow-green border. The agar between the streaks is orange.
+
+**Panel C.**
+- Streaked growth, brownish-orange.
+- Most of the agar around and between the streaks is translucent yellow.
+- This contrasts with patches of opaque red agar: an elongated red patch in the centre of the plate, a rounded red patch at the left edge, and a red band along parts of the rim.
+
+**Quality.** All photographs are in focus, with even lighting.
+
+## 11. Golden solution
+**Step 1: how haemolysis is read.**
+Haemolysis is judged from the agar around and beneath the growth, not from the colour of the colonies.
+- $\beta$ (complete) haemolysis: the red cells are fully lysed, so the agar becomes translucent and lighter (here, yellow).
+- $\alpha$ (partial) haemolysis: the agar next to the growth is discoloured (greenish, greenish-yellow or brownish) but not cleared.
+- $\gamma$ (no haemolysis): the agar beside the growth is unchanged from the agar away from the growth.
+
+**Step 2: plate C is beta.**
+Large areas of agar around and between the streaks have turned translucent yellow. They contrast sharply with the remaining opaque red patches in the centre, at the left edge and along the rim. This is complete lysis, so $\beta$.
+
+**Step 3: plate B is alpha.**
+The growth is pale yellow. Each streak is bordered by a narrow yellow-green margin of discoloured agar. That margin is not translucent: it does not show the clearing seen across plate C. Discolouration without clearing is partial lysis, so $\alpha$.
+
+**Step 4: plate A is gamma.**
+The streaks are dark olive-brown, but that colour belongs to the colonies themselves.
+- The agar immediately beside and between the streaks is the same orange as the agar at the rim, away from the growth.
+- It shows no translucent clearing (contrast C) and no discoloured margin extending beyond the growth (contrast B).
+- The dark appearance of the growth is therefore not a haemolytic reaction. It is $\gamma$.
+
+**Step 5: final answer.**
+Listing the plates in the order A, B, C:
+
+$$\mathrm{A} \rightarrow \gamma \qquad \mathrm{B} \rightarrow \alpha \qquad \mathrm{C} \rightarrow \beta$$
+
+**Final answer:** gamma, alpha, beta
+
+## 12. References
+1. Mogrovejo DC, Perini L, Gostinčar C, Sepčić K, Turk M, Ambrožič-Avguštin J, Brill FHH, Gunde-Cimerman N. Prevalence of Antimicrobial Resistance and Hemolytic Phenotypes in Culturable Arctic Bacteria. *Frontiers in Microbiology*. 2020;11:570. doi:10.3389/fmicb.2020.00570.
+
+Sections used:
+- Figure 2 caption: "(A) L-1909 showing no hemolysis (referred to as γ-hemolysis); (B) N58 showing α-hemolysis; (C) L-2656 showing β-hemolysis".
+- Materials and Methods, "Hemolytic Assay on Blood Agar": Blood Agar Base with 5% sterile sheep or bovine blood, incubated at +15 and +37 °C for up to 7 days.
+- Table 2, haemolysis at 15 °C on both bovine and sheep blood:
+
+| Isolate | Panel | Organism | Bovine blood, 15 °C | Sheep blood, 15 °C | At 37 °C |
+|---|---|---|---|---|---|
+| L-1909 | A | *Arthrobacter* sp. | γ | γ | no growth |
+| N58 | B | *Carnobacterium* sp. | α+ | α+ | no growth |
+| L-2656 | C | *Pseudomonas fluorescens* | β+ | β | not used in this task |
+
+These sources support Steps 1–5.
+
+## 13. Distractors (one per box)
+```
+alpha, gamma, beta
+```
+```
+gamma, gamma, beta
+```
+```
+alpha, alpha, beta
+```
+```
+gamma, beta, beta
+```
+```
+beta, alpha, beta
+```
+
+## 14. Pre-test
+Internal blind runs used the image only, with one view, no zoom, no code and no web access. The correct answer is gamma, alpha, beta.
+
+| Run | Model | Answer | Result |
+|---|---|---|---|
+| 1 | Opus | alpha, gamma, beta | FAIL |
+| 2 | Opus | alpha, gamma, beta | FAIL |
+| 3 | Opus | gamma, alpha, beta | pass |
+| 4 | Sonnet | gamma, gamma, beta | FAIL |
+
+Three of four runs failed. Every failure came from plates A and B:
+- **Plate A:** the dark olive-brown colour of the colonies was read as greenish-brown discolouration of the agar, giving alpha.
+- **Plate B:** the narrow yellow-green margin was overlooked, giving gamma.
+
+Every run classified plate C correctly.
+
+Platform Block 1 and Block 2 still need to be run.
+
+## 15. Model failure justification (provisional, to be completed with the platform responses)
+**Error type:** Data extraction error. The model attributed the colour of the colonies to the agar and overlooked a narrow discoloured margin.
+
+Expected failure, seen in three of four internal runs: the response swaps plates A and B and answers "alpha, gamma, beta".
+- **Plate A.** The model reads the dark olive-brown streaks of plate A as "a darker greenish-brown" discolouration of the medium and calls it alpha. In Image 1, panel A, the dark colour belongs to the streaked growth itself. The agar beside and between the streaks is the same orange as the agar at the rim, with no discoloured margin (contrast panel B) and no clearing (contrast panel C).
+- **Plate B.** The model reports that the agar around the pale yellow growth "stays opaque orange-red" and calls it gamma. Panel B actually shows a narrow yellow-green margin of discoloured, uncleared agar along each streak, which is alpha.
+
+The source article's Figure 2 caption gives "(A) L-1909 showing no hemolysis (referred to as γ-hemolysis); (B) N58 showing α-hemolysis; (C) L-2656 showing β-hemolysis". The correct answer is gamma, alpha, beta.
