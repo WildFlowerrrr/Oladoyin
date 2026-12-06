@@ -100,7 +100,7 @@ apart. The rings are smooth, with no visible spines.
 
 **Step 7: estimate the annulus spacing in panel D against its 40 µm scale bar.** Each narrow annulus is about as long as the scale bar, so the annuli are about $40\ \mu\mathrm{m}$ apart. Each carries a pointed spine at its posterior edge (arrow); E shows a row of such spines.
 
-**Step 8: estimate the spine length in panel F against its 20 µm scale bar.** The spine is about one and a half bar lengths long:
+**Step 8: estimate the spine length in panel F against its 20 µm scale bar.** The spine is about 1.4 bar lengths long:
 $$1.4 \times 20\ \mu\mathrm{m} \approx 28\ \mu\mathrm{m}$$
 Because the spine is cut obliquely, this is a lower bound. It fits the 16–32 µm cuticular spines that, among pentastomes infecting humans, only *Linguatula serrata* has.
 
