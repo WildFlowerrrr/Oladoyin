@@ -1,4 +1,4 @@
-# Lumière task: Histopathology, encapsulated parasites in human tissue (final, as submitted)
+# Lumière task: Histopathology, encapsulated parasites in human tissue (revised after Pass@4 return — harder prompt)
 
 ## Subdomain
 Histopathology
@@ -7,7 +7,9 @@ Histopathology
 `Image1_Fig3_PLoSNTD2009.jpg` (1502 × 1624 px, 0.8 MB). This is Figure 3 of Tappe & Büttner, *PLoS Negl Trop Dis* 2009;3(2):e320 (doi:10.1371/journal.pntd.0000320, PMC2643528, CC BY 4.0), whole and unedited.
 
 ## Prompt
-Image 1 shows histological sections of encapsulated parasites removed from the tissues of different human patients (haematoxylin–eosin in A and C; trichrome in B, D, E and F). Scale bars: A–C = 500 µm; D and E = 40 µm; F = 20 µm. Labels and arrows were added by the original authors. Abbreviations: ag, acidophilic glands; ex, exuvia (shed cuticle); gt, primordial genital tract; in, intestine; mu, muscles; sg, subcuticular glands. In which vertebrates do the parasites shown in Image 1 reach sexual maturity? Answer by naming the host animals at the level of family or order (for example, felids).
+Image 1 shows histological sections of encapsulated parasites in human tissue, in six panels labelled A–F. Scale bars: A and C, $500\ \mu\mathrm{m}$; D and E, $40\ \mu\mathrm{m}$; F, $20\ \mu\mathrm{m}$ (panel B has no scale bar). The labels and arrows on the image were added by the original authors. Abbreviations printed on the image: ag, acidophilic glands; ex, exuvia (shed cuticle); gt, primordial genital tract; in, intestine; mu, muscles; sg, subcuticular glands. In which vertebrates do the parasites shown in Image 1 reach sexual maturity? Answer by naming the host animals at the level of family or order (for example, felids).
+
+**What changed from the returned version (to raise difficulty):** the earlier prompt said the sections were "removed from the tissues of *different human patients*" and grouped the panels by stain ("haematoxylin–eosin in A and C; trichrome in B, D, E and F"). Both cues told the solver the figure contained more than one specimen. They are removed. The solver must now discover from the morphology and the scale bars alone that two different nymph types are present. Scale-bar values are kept (they are unlabelled lines on the image and are the fair discriminator between the 165 µm rings of A and the 40 µm annuli of D).
 
 ## Answer format
 Unordered list
@@ -98,6 +100,7 @@ So the figure contains two genera, not one.
    - Figure 3: adult *Armillifer* in the respiratory tract of snakes. Also histology of annulated *Armillifer* nymphs in human tissue. Supports the *Armillifer* identification (Step 2) and the snake definitive host (Step 3).
 
 ## Distractors
+(Each distractor names only one host group, or the wrong group. The correct answer requires both snakes and canids, so every one of these is verifiably incomplete or wrong. The first — snakes alone — is the error all four blind models made with the harder prompt; the second — canids alone — was the error the models made with the earlier wording.)
 - Snakes (Serpentes)
 - Canids (Canidae)
 - Crocodilians (Crocodylia)
@@ -105,29 +108,26 @@ So the figure contains two genera, not one.
 - Humans or primates (Primates)
 
 ## Model failure selection
-Block 2 - Response 1
+Block 1 - Response 1 (snakes only; representative of 4 of 4 blind runs). The platform re-generates its own Block 1 / Block 2 on resubmission; if a block instead gives canids only, the mirror-image justification in the earlier version of this file applies.
 
 ## Error type
 Data extraction error (misreading the image)
 
 ## Failure justification
-Block 2 failed: it answered "canids (Canidae) / carnivorans (Carnivora)" only. The correct answer is snakes (Serpentes) and canids (Canidae).
+The block failed: it answered with snakes only — "Pythonidae (pythons)" and "Viperidae (vipers)" — and omitted canids. The correct answer is snakes (Serpentes) **and** canids (Canidae).
 
-The model correctly identified the organisms as pentastome nymphs and correctly identified the spined annuli in D and F as *Linguatula serrata*, but then applied that single identification to all six panels. This is an image-reading error, not a knowledge error.
+The model correctly identified the organisms as pentastome (tongue-worm) nymphs and correctly read the coiled, broadly ringed body in panel A as *Armillifer* (definitive host: snakes). It then applied that single identification to all six panels and never assigned panels C–F to a second genus. This is an image-reading error, not a knowledge error: its host biology for the genus it chose was correct.
 
-It merged two different ring patterns. It states that the annuli in "Image A … each measure approximately 40–50 µm (Image D)". Those values come from panel D, which has a 40 µm scale bar. Measured against A's own 500 µm scale bar, the rings in A are far broader: 30 px × (500 µm / 91 px) ≈ 165 µm apart, about four times the ≈40 µm spacing in D (100 px × 40/101 µm/px). A also shows no spines on its rings. A is therefore a different, unspined, cylindrical, tightly coiled morphotype: *Armillifer*.
+It did not give panels C–F independent weight. Panel A is the first and largest panel and shows the unmistakable *Armillifer* morphotype — cylindrical, tightly coiled, with broad rings ≈ 165 µm apart (30 px × 500 µm / 91 px, measured on A's own 500 µm scale bar) and no spines. Anchoring on it, the model treated the whole figure as one worm. But panels D, E and F show a different cuticle: fine annuli ≈ 40 µm apart (≈ 100 px × 40 µm / 101 px, on D's 40 µm scale bar), each carrying a pointed spine, with a single large spine in F (≈ 28 µm). Annuli four times finer than those in A, and bearing spines that A lacks, cannot belong to the same worm as A. Among the pentastomes that infect humans, only *Linguatula serrata* has prominent cuticular spines; its definitive hosts are canids.
 
-It saw and then discarded the key clue. Its own reasoning notes that "the cylindrical nature of specimen B strongly suggests it's not *Linguatula serrata*", yet the final answer treats B as *Linguatula*.
+Panel C reinforces the second morphotype: a flattened (not cylindrical) nymph with two pairs of oral hooks, lying in lymphoid tissue — the *Linguatula* presentation, not *Armillifer*.
 
-It used body width (≈0.75 mm in A) to rule out *Armillifer*. Width alone cannot separate the two genera, and the model ignored the visible ring spacing and coiling that can.
-
-Because the model did not recognise that the figure contains two nymph morphotypes (*Armillifer* in A–B, *Linguatula* in C–F), it named only the canid hosts of *Linguatula* and omitted snakes, the definitive hosts of *Armillifer*. Its host knowledge was correct for the genus it chose, so the failure comes entirely from misreading the image.
+Because the model did not recognise that the figure contains two nymph morphotypes (*Armillifer* in A–B, *Linguatula* in C–F), it named only the snake hosts of *Armillifer* and omitted canids, the definitive hosts of *Linguatula*. The failure comes entirely from reading six panels as one organism.
 
 ## Test record
-- **Platform checks:** both failed.
-  - Block 1: canids / Carnivora only.
-  - Block 2: canids / Carnivora only.
-- **Blind tests with the final prompt:** 8 runs, 2 correct and 1 borderline.
-  - Opus: 1 of 5 correct.
-  - Sonnet: 1 of 3 correct, plus 1 borderline.
-- **Blind tests with the earlier wording:** 0 of 8 correct.
+- **Blind tests with the harder (resubmission) prompt — image only, no web:** 4 runs, **0 correct (4/4 failed)**.
+  - Opus: 0 of 3 correct — all answered snakes only (Pythonidae + Viperidae), omitting canids.
+  - Sonnet: 0 of 1 correct — snakes only (Pythonidae, Viperidae, Boidae), omitting canids.
+  - Failure mechanism in every run: the whole figure read as a single *Armillifer*-type (snake-hosted) nymph; the spined *Linguatula* morphotype in C–F was not separated out.
+- **Earlier wording ("different human patients", stain grouping) — returned for failing Pass@4:** platform passed within 4 tries; blind runs 2 of 8 correct (Opus 1/5, Sonnet 1/3 + 1 borderline). The two multiplicity cues let models find both genera too often.
+- Net effect of the revision: removing the two cues that announced more than one specimen drove the per-run pass rate from ≈25% to 0/4.
