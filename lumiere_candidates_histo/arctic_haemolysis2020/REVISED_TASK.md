@@ -80,6 +80,11 @@ The streaks are dark olive-brown, but that colour belongs to the colonies themse
 - It shows no translucent clearing (contrast C) and no discoloured margin extending beyond the growth (contrast B).
 - The dark appearance of the growth is therefore not a haemolytic reaction. It is $\gamma$.
 
+**Check by colour sampling (no image editing).** Mean pixel values sampled from the unmodified image confirm the visual reading. Hue is given as the green-to-red ratio (G/R) and brightness as R+G+B.
+- Plate A: the agar 3–15 px beside the streaks has the same hue as the agar away from the growth (G/R $\approx 0.56$ in both). Its brightness (282–292) lies between that of the dark colonies (239) and the agar (302), as expected from the edge of a dark streak. There is no discoloured zone, so $\gamma$.
+- Plate B: the agar 3–15 px beside the streaks is shifted towards green (G/R $0.57$–$0.59$, against $0.56$ for the agar away from the growth). It is also darker (266–268) than both the colonies (280) and the agar away from the growth (281). A zone that is darker than both neighbours cannot be blur between them: it is a discoloured, uncleared margin, so $\alpha$.
+- Plate C: the agar beside the streaks is much brighter (372–375) and strongly shifted towards yellow (G/R $\approx 0.68$), which shows clearing, so $\beta$.
+
 **Step 5: final answer.**
 Listing the plates in the order A, B, C:
 
