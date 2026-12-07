@@ -133,3 +133,6 @@ Because the model did not recognise that the figure contains two nymph morphotyp
 - Net effect of the revision: removing the two cues that announced more than one specimen drove the per-run pass rate from ≈25% to 0/4.
 - **v2 on platform:** Block 1 failed (canids only, read every panel as Linguatula); Block 2 passed (snakes and canids; named the source paper; misassigned panel E to Armillifer).
 - **v3 blind tests (panels A and E, image only, no web):** 3 of 4 failed. Opus 2/3 failed and Sonnet 1/1 failed (snakes only, E grouped with A); Opus 1/3 passed, placing E with Linguatula "mainly because of its staining and grouping, but that is not certain".
+
+## Status: RETIRED (7 Dec 2026)
+Not resubmitted. The platform model recognises the source figure (Block 2 named Tappe & Büttner 2009), and the caption assigns A–B to Armillifer and C–F to Linguatula, so any host question on these panels can be answered by recalling the caption. v2 failed 4/4 internally but passed platform Block 2; v3 already passes 1/4 internally. Narrowing further (e.g. cropping D and F) would make panel E unidentifiable for an expert.
